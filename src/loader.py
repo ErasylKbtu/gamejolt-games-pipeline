@@ -1,12 +1,12 @@
 """
 Step 3 of the pipeline: loading into SQLite3.
 
-Input : data/processed/itch_games_clean_*.csv
+Input : data/processed/gamejolt_games_clean_*.csv
 Output: data/output.db  (tables `games` and `pipeline_runs`, schema in sql/create_table.sql)
 
 Load strategy = UPSERT by game_id:
   - new game        -> INSERT
-  - existing game   -> UPDATE (rating, price, rank... can change every day)
+  - existing game   -> UPDATE (price, rank, platforms... can change every day)
 So running the DAG every day never creates duplicates in the table.
 """
 
@@ -24,10 +24,9 @@ DB_PATH = PROJECT_DIR / "data" / "output.db"
 SCHEMA_PATH = PROJECT_DIR / "sql" / "create_table.sql"
 
 COLUMNS = [
-    "game_id", "title", "url", "author", "author_url", "is_verified_author",
-    "description", "genre", "rating_avg", "rating_count",
-    "price_usd", "is_free", "is_on_sale", "discount_percent",
-    "is_web_playable", "has_windows", "has_macos", "has_linux", "has_android",
+    "game_id", "slug", "title", "url", "developer", "developer_username",
+    "is_verified_developer", "pricing_type", "price_usd", "is_free",
+    "has_windows", "has_mac", "has_linux", "has_web_build", "has_other_os",
     "platform_count", "rank_position", "source_url", "scraped_at", "loaded_at",
 ]
 
@@ -85,5 +84,5 @@ def load_games(clean_path: str, db_path: Path = DB_PATH) -> int:
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
-    latest = sorted((PROJECT_DIR / "data" / "processed").glob("itch_games_clean_*.csv"))[-1]
+    latest = sorted((PROJECT_DIR / "data" / "processed").glob("gamejolt_games_clean_*.csv"))[-1]
     load_games(str(latest))

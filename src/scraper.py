@@ -1,10 +1,12 @@
 """
 Step 1 of the pipeline: scraping.
 
-Collects game cards from https://itch.io/games/top-rated with Playwright.
-The page is dynamic: only ~36 games are in the first HTML, the next batches
-are loaded by JavaScript when the user scrolls to the bottom (infinite scroll).
-So we open a real (headless) Chromium, scroll, and wait until new cards appear.
+Collects game cards from https://gamejolt.com/games/best with Playwright.
+Game Jolt is a single-page application (Vue.js): the HTML the server sends has
+NO game cards at all - JavaScript downloads the data and draws the cards.
+On top of that the list uses infinite scroll: the next batch of games is loaded
+only when the user scrolls to the bottom. So we open a real (headless) Chromium,
+scroll, and wait until new cards appear.
 
 The scraper saves RAW data (strings exactly as they are on the page) to
 data/raw/*.json. All parsing/cleaning happens later in cleaner.py.
@@ -24,8 +26,8 @@ logger = logging.getLogger(__name__)
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = PROJECT_DIR / "data" / "raw"
 
-START_URL = "https://itch.io/games/top-rated"
-CARD_SELECTOR = "div.game_cell"
+START_URL = "https://gamejolt.com/games/best"
+CARD_SELECTOR = "a.game-thumbnail"
 
 # JavaScript that runs inside the browser and turns every game card into a dict.
 # We only read text/attributes here - no cleaning.
@@ -41,25 +43,22 @@ EXTRACT_JS = """
     };
     return {
         position:      index + 1,
-        game_id:       card.getAttribute('data-game_id'),
-        title:         text('.game_title a.title'),
-        url:           attr('.game_title a.title', 'href'),
-        description:   text('.game_text'),
-        author:        text('.game_author a'),
-        author_url:    attr('.game_author a', 'href'),
-        verified:      card.querySelector('.game_author .icon_verified') !== null,
-        rating_tooltip: attr('.game_rating', 'data-tooltip'),
-        rating_count:  text('.game_rating .rating_count'),
-        genre:         text('.game_genre'),
-        price_value:   text('.price_tag .price_value'),
-        price_title:   attr('.price_tag', 'title'),
-        sale_tag:      text('.price_tag .sale_tag'),
-        web_playable:  card.querySelector('.game_platform .web_flag') !== null,
-        platforms:     Array.from(card.querySelectorAll('.game_platform .icon'))
-                            .map(el => el.getAttribute('title')),
+        href:          card.getAttribute('href'),
+        title:         text('._title'),
+        title_attr:    attr('._title', 'title'),
+        developer:     text('._dev'),
+        developer_attr: attr('._dev', 'title'),
+        verified:      card.querySelector('._dev .jolticon-verified') !== null,
+        price_amount:  text('._pricing-amount'),
+        price_tag:     text('._pricing-tag'),
+        os_icons:      Array.from(card.querySelectorAll('._os .jolticon')).map(el => el.className),
     };
 })
 """
+
+
+def _card_count(page) -> int:
+    return page.locator(CARD_SELECTOR).count()
 
 
 def _scroll_and_wait(page, previous_count: int, timeout_ms: int) -> int:
@@ -67,6 +66,7 @@ def _scroll_and_wait(page, previous_count: int, timeout_ms: int) -> int:
 
     Returns the new number of cards (equal to previous_count if nothing new came).
     """
+    page.mouse.wheel(0, 20_000)  # a real wheel event, like a user
     page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
     try:
         page.wait_for_function(
@@ -75,10 +75,10 @@ def _scroll_and_wait(page, previous_count: int, timeout_ms: int) -> int:
         )
     except PlaywrightTimeoutError:
         pass  # nothing new appeared during timeout
-    return page.locator(CARD_SELECTOR).count()
+    return _card_count(page)
 
 
-def scrape_games(target: int = 300, headless: bool = True, max_scrolls: int = 40,
+def scrape_games(target: int = 300, headless: bool = True, max_scrolls: int = 60,
                  output_dir: Path = RAW_DIR) -> str:
     """Scrape at least `target` game cards and save them to a JSON file.
 
@@ -93,6 +93,7 @@ def scrape_games(target: int = 300, headless: bool = True, max_scrolls: int = 40
         browser = p.chromium.launch(headless=headless)
         context = browser.new_context(
             viewport={"width": 1366, "height": 900},
+            locale="en-US",
             user_agent=("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
                         "(KHTML, like Gecko) Chrome/131.0 Safari/537.36"),
         )
@@ -101,9 +102,10 @@ def scrape_games(target: int = 300, headless: bool = True, max_scrolls: int = 40
         page.route("**/*.{png,jpg,jpeg,gif,webp,svg}", lambda route: route.abort())
 
         page.goto(START_URL, wait_until="domcontentloaded", timeout=60_000)
+        # The cards do not exist in the HTML: wait until JavaScript draws them.
         page.wait_for_selector(CARD_SELECTOR, timeout=30_000)
-        count = page.locator(CARD_SELECTOR).count()
-        logger.info("First page loaded: %d cards", count)
+        count = _card_count(page)
+        logger.info("First batch rendered by JavaScript: %d cards", count)
 
         # Infinite scroll loop
         empty_scrolls = 0
@@ -136,7 +138,7 @@ def scrape_games(target: int = 300, headless: bool = True, max_scrolls: int = 40
     if not records:
         raise RuntimeError("Scraper collected 0 records - page structure may have changed")
 
-    file_name = f"itch_games_raw_{datetime.now():%Y%m%d_%H%M%S}.json"
+    file_name = f"gamejolt_games_raw_{datetime.now():%Y%m%d_%H%M%S}.json"
     out_path = output_dir / file_name
     out_path.write_text(json.dumps(records, ensure_ascii=False, indent=2), encoding="utf-8")
 

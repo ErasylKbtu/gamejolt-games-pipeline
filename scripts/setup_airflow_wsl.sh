@@ -27,7 +27,7 @@ python -m playwright install --with-deps chromium
 
 # Put the DAG into Airflow's dags folder as a symlink to the project file
 mkdir -p "$AIRFLOW_HOME/dags"
-ln -sf "$PROJECT_DIR/airflow_dag.py" "$AIRFLOW_HOME/dags/itch_games_pipeline.py"
+ln -sf "$PROJECT_DIR/airflow_dag.py" "$AIRFLOW_HOME/dags/gamejolt_games_pipeline.py"
 
 grep -q "AIRFLOW_HOME=" "$HOME/.bashrc" || echo "export AIRFLOW_HOME=$AIRFLOW_HOME" >> "$HOME/.bashrc"
 

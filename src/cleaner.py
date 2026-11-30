@@ -1,18 +1,22 @@
 """
 Step 2 of the pipeline: cleaning and preprocessing.
 
-Input : data/raw/itch_games_raw_*.json   (strings exactly as on the web page)
-Output: data/processed/itch_games_clean_*.csv (typed, normalized, no duplicates)
+Input : data/raw/gamejolt_games_raw_*.json   (strings exactly as on the web page)
+Output: data/processed/gamejolt_games_clean_*.csv (typed, normalized, no duplicates)
 
 Cleaning steps:
-  1. Normalize text fields (remove invisible unicode chars, extra spaces).
-  2. Remove records without required fields (game_id, title, url).
-  3. Remove duplicates (same game_id or same url).
-  4. Type conversions: id/rating/price/discount -> numbers, platform list -> 0/1 flags,
-     scraped_at -> datetime.
-  5. Handle missing values: genre -> "Unknown", description -> "No description",
-     price missing -> 0.0 (free game), discount missing -> 0.
-  6. Validate ranges (rating 0..5, price >= 0, discount 0..100).
+  1. Normalize text fields (Unicode NFKC, invisible characters, extra/trailing spaces).
+  2. Parse the link "/games/<slug>/<id>" -> game_id (int), slug, absolute URL.
+  3. Remove records without required fields (game_id, title) and duplicates.
+  4. Type conversions:
+       price "$14.99" / "14,99 $" -> 14.99 (REAL), "Free" -> 0.0, "Name Your Price" -> 0.0
+       pricing type -> one of: paid, free, name_your_price, not_listed
+       developer "Name (@user)" -> developer + developer_username
+       platform icon classes -> 0/1 flags + platform_count
+       scraped_at -> datetime
+  5. Handle missing values: no price on the card -> pricing_type "not_listed", price NULL;
+     no platform icons -> all flags 0 and platforms_listed = 0.
+  6. Validate ranges (price >= 0, game_id > 0).
 """
 
 import json
@@ -27,60 +31,88 @@ logger = logging.getLogger(__name__)
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
 PROCESSED_DIR = PROJECT_DIR / "data" / "processed"
+BASE_URL = "https://gamejolt.com"
 
 # Final column order = columns of the SQLite table (see sql/create_table.sql)
 FINAL_COLUMNS = [
-    "game_id", "title", "url", "author", "author_url", "is_verified_author",
-    "description", "genre", "rating_avg", "rating_count",
-    "price_usd", "is_free", "is_on_sale", "discount_percent",
-    "is_web_playable", "has_windows", "has_macos", "has_linux", "has_android",
+    "game_id", "slug", "title", "url", "developer", "developer_username",
+    "is_verified_developer", "pricing_type", "price_usd", "is_free",
+    "has_windows", "has_mac", "has_linux", "has_web_build", "has_other_os",
     "platform_count", "rank_position", "source_url", "scraped_at",
 ]
 
-# zero-width space, zero-width joiner/non-joiner, BOM, non-breaking space ...
+# zero-width space, zero-width joiner/non-joiner, word joiner, BOM
 INVISIBLE_CHARS = re.compile(r"[​‌‍⁠﻿]")
-PRICE_RE = re.compile(r"\$\s*([\d,]+(?:\.\d+)?)")
-RATING_RE = re.compile(r"([\d.]+)\s+average rating from\s+([\d,]+)")
-INT_RE = re.compile(r"[\d,]+")
+HREF_RE = re.compile(r"^/games/([^/]+)/(\d+)$")          # /games/batim/231092
+USERNAME_RE = re.compile(r"\(@([A-Za-z0-9_.-]+)\)\s*$")  # "Joey Drew Studios (@JoeyDrewStudios)"
+NUMBER_RE = re.compile(r"\d+(?:[.,]\d+)?")                # 14.99 or 14,99
+
+# icon class on the page -> our column
+PLATFORM_ICONS = {
+    "jolticon-windows": "has_windows",
+    "jolticon-mac": "has_mac",
+    "jolticon-linux": "has_linux",
+    "jolticon-html5": "has_web_build",
+    "jolticon-unity": "has_web_build",
+    "jolticon-flash": "has_web_build",
+    "jolticon-other-os": "has_other_os",
+}
+PLATFORM_COLUMNS = ["has_windows", "has_mac", "has_linux", "has_web_build", "has_other_os"]
 
 
 def normalize_text(value):
     """Clean one text value. Empty strings become None (= missing)."""
-    if value is None or (isinstance(value, float) and pd.isna(value)):
+    if not isinstance(value, str):  # None / NaN = missing
         return None
-    text = unicodedata.normalize("NFKC", str(value))
+    text = unicodedata.normalize("NFKC", value)
     text = INVISIBLE_CHARS.sub("", text)
     text = re.sub(r"\s+", " ", text).strip()
     return text or None
 
 
-def parse_price(price_value, price_title):
-    """'$7.99' -> 7.99. If the visible price is missing, use the tooltip
-    'Pay $3 or more for this game'. No price tag at all means the game is free."""
-    for source in (price_value, price_title):
-        if isinstance(source, str):
-            match = PRICE_RE.search(source)
-            if match:
-                return float(match.group(1).replace(",", ""))
-    return 0.0
-
-
-def parse_rating(tooltip):
-    """'4.88 average rating from 11,925 total ratings' -> (4.88, 11925)."""
-    if not isinstance(tooltip, str):  # None / NaN = missing
-        return None, None
-    match = RATING_RE.search(tooltip)
+def parse_href(href):
+    """'/games/batim/231092' -> (231092, 'batim'). Anything else -> (None, None)."""
+    match = HREF_RE.match(href) if isinstance(href, str) else None
     if not match:
         return None, None
-    return float(match.group(1)), int(match.group(2).replace(",", ""))
+    return int(match.group(2)), match.group(1)
 
 
-def parse_int(text):
-    """'(11,925 total ratings)' -> 11925, '-45%' -> 45."""
-    if not isinstance(text, str):  # None / NaN = missing
-        return None
-    match = INT_RE.search(text)
-    return int(match.group(0).replace(",", "")) if match else None
+def parse_username(developer_attr):
+    """'Joey Drew Studios (@JoeyDrewStudios)' -> 'JoeyDrewStudios'."""
+    match = USERNAME_RE.search(developer_attr) if isinstance(developer_attr, str) else None
+    return match.group(1) if match else None
+
+
+def parse_price(price_amount, price_tag):
+    """Return (pricing_type, price_usd).
+
+    '$14.99' or '14,99 $' -> ('paid', 14.99)   (comma = decimal separator in some locales)
+    'Free'                -> ('free', 0.0)
+    'Name Your Price'     -> ('name_your_price', 0.0)   minimum price is 0
+    nothing on the card   -> ('not_listed', None)
+    """
+    if isinstance(price_amount, str):
+        match = NUMBER_RE.search(price_amount)
+        if match:
+            return "paid", float(match.group(0).replace(",", "."))
+    if isinstance(price_tag, str):
+        tag = price_tag.lower()
+        if tag == "free":
+            return "free", 0.0
+        if "name your price" in tag:
+            return "name_your_price", 0.0
+    return "not_listed", None
+
+
+def platform_flags(icon_classes):
+    """['jolticon jolticon-windows -icon', ...] -> {'has_windows': 1, ...}."""
+    flags = dict.fromkeys(PLATFORM_COLUMNS, 0)
+    for cls in icon_classes or []:
+        for icon, column in PLATFORM_ICONS.items():
+            if icon in cls.split():
+                flags[column] = 1
+    return flags
 
 
 def clean_dataframe(raw_records: list) -> pd.DataFrame:
@@ -89,65 +121,56 @@ def clean_dataframe(raw_records: list) -> pd.DataFrame:
     logger.info("Raw records: %d", n_raw)
 
     # 1. Normalize text fields
-    text_cols = ["game_id", "title", "url", "description", "author", "author_url",
-                 "genre", "rating_tooltip", "rating_count", "price_value",
-                 "price_title", "sale_tag", "source_url"]
-    for col in text_cols:
+    for col in ["href", "title", "title_attr", "developer", "developer_attr",
+                "price_amount", "price_tag", "source_url"]:
         df[col] = df[col].map(normalize_text).astype(object)
-    df["url"] = df["url"].str.rstrip("/").str.lower()
-    df["genre"] = df["genre"].str.title()
+    # the visible title can be cut on the card; the title attribute holds the full one
+    df["title"] = df["title_attr"].where(df["title_attr"].notna(), df["title"])
 
-    # 2. Required fields
+    # 2. Link -> id, slug, absolute URL
+    parsed = df["href"].map(parse_href)
+    df["game_id"] = parsed.map(lambda p: p[0])
+    df["slug"] = parsed.map(lambda p: p[1])
+    df["url"] = BASE_URL + df["href"].fillna("")
+
+    # 3. Required fields and duplicates
     before = len(df)
-    df = df.dropna(subset=["game_id", "title", "url"])
-    logger.info("Dropped %d rows without game_id/title/url", before - len(df))
-
-    # 3. Duplicates (infinite scroll can show the same card twice)
+    df = df.dropna(subset=["game_id", "title"])
+    logger.info("Dropped %d rows without game_id/title", before - len(df))
     before = len(df)
     df = df.drop_duplicates(subset="game_id", keep="first")
-    df = df.drop_duplicates(subset="url", keep="first")
     logger.info("Dropped %d duplicate rows", before - len(df))
 
     # 4. Type conversions
     df["game_id"] = df["game_id"].astype(int)
     df["rank_position"] = df["position"].astype(int)
+    df["developer_username"] = df["developer_attr"].map(parse_username)
+    df["developer"] = df["developer"].fillna(df["developer_username"])
+    df["is_verified_developer"] = df["verified"].astype(bool).astype(int)
 
-    ratings = df["rating_tooltip"].map(parse_rating)
-    df["rating_avg"] = ratings.map(lambda r: r[0])
-    df["rating_count"] = [rc if rc is not None else parse_int(txt)
-                          for rc, txt in zip(ratings.map(lambda r: r[1]), df["rating_count"])]
+    prices = [parse_price(a, t) for a, t in zip(df["price_amount"], df["price_tag"])]
+    df["pricing_type"] = [p[0] for p in prices]
+    df["price_usd"] = [p[1] for p in prices]
+    df["is_free"] = df["pricing_type"].isin(["free", "name_your_price"]).astype(int)
 
-    df["price_usd"] = [parse_price(v, t) for v, t in zip(df["price_value"], df["price_title"])]
-    df["discount_percent"] = df["sale_tag"].map(parse_int)
-    df["is_on_sale"] = df["sale_tag"].notna().astype(int)
-
-    platforms = df["platforms"].map(lambda lst: " ".join(lst or []).lower())
-    df["has_windows"] = platforms.str.contains("windows").astype(int)
-    df["has_macos"] = platforms.str.contains("macos").astype(int)
-    df["has_linux"] = platforms.str.contains("linux").astype(int)
-    df["has_android"] = platforms.str.contains("android").astype(int)
-    df["is_web_playable"] = df["web_playable"].astype(bool).astype(int)
-    df["is_verified_author"] = df["verified"].astype(bool).astype(int)
-    df["platform_count"] = df[["has_windows", "has_macos", "has_linux",
-                               "has_android", "is_web_playable"]].sum(axis=1)
+    flags = pd.DataFrame([platform_flags(icons) for icons in df["os_icons"]], index=df.index)
+    df = pd.concat([df, flags], axis=1)
+    df["platform_count"] = df[PLATFORM_COLUMNS].sum(axis=1)
 
     df["scraped_at"] = pd.to_datetime(df["scraped_at"], utc=True).dt.strftime("%Y-%m-%d %H:%M:%S")
 
-    # 5. Missing values
-    missing = df[["description", "genre", "author", "rating_avg", "rating_count"]].isna().sum()
-    logger.info("Missing values before filling:\n%s", missing.to_string())
-    df["genre"] = df["genre"].fillna("Unknown")
-    df["description"] = df["description"].fillna("No description")
-    df["author"] = df["author"].fillna("Unknown")
-    df["discount_percent"] = df["discount_percent"].fillna(0).astype(int)
-    df["rating_count"] = df["rating_count"].fillna(0).astype(int)
-    # rating_avg stays NULL if the site did not show it (0 would be a fake rating)
-    df["is_free"] = (df["price_usd"] == 0).astype(int)
+    # 5. Missing values (report them; price stays NULL when the card shows no price)
+    logger.info("Pricing types: %s", df["pricing_type"].value_counts().to_dict())
+    logger.info("Games without price on the card: %d (price_usd = NULL)",
+                int((df["pricing_type"] == "not_listed").sum()))
+    logger.info("Games without platform icons: %d", int((df["platform_count"] == 0).sum()))
+    missing_dev = int(df["developer"].isna().sum())
+    df["developer"] = df["developer"].fillna("Unknown")
+    logger.info("Missing developer names filled with 'Unknown': %d", missing_dev)
 
     # 6. Validation of ranges
     before = len(df)
-    valid = (df["rating_avg"].isna() | df["rating_avg"].between(0, 5)) \
-        & (df["price_usd"] >= 0) & df["discount_percent"].between(0, 100)
+    valid = (df["game_id"] > 0) & (df["price_usd"].isna() | (df["price_usd"] >= 0))
     df = df[valid]
     logger.info("Dropped %d rows with invalid values", before - len(df))
 
@@ -176,5 +199,5 @@ def clean_games(raw_path: str, output_dir: Path = PROCESSED_DIR) -> str:
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(name)s: %(message)s")
-    latest = sorted((PROJECT_DIR / "data" / "raw").glob("itch_games_raw_*.json"))[-1]
+    latest = sorted((PROJECT_DIR / "data" / "raw").glob("gamejolt_games_raw_*.json"))[-1]
     clean_games(str(latest))

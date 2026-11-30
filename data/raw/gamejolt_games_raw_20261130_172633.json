@@ -1,0 +1,5330 @@
+[
+  {
+    "position": 1,
+    "href": "/games/ShadowsAwaken/620021",
+    "title": "Shadows Awaken",
+    "title_attr": "Shadows Awaken",
+    "developer": "Kyesen ",
+    "developer_attr": "Kyesen (@Kyesen)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 2,
+    "href": "/games/batim/231092",
+    "title": "Bendy and the Ink Machine",
+    "title_attr": "Bendy and the Ink Machine",
+    "developer": "Joey Drew Studios ",
+    "developer_attr": "Joey Drew Studios (@JoeyDrewStudios)",
+    "verified": true,
+    "price_amount": "$19.98",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 3,
+    "href": "/games/raldicrackhouse/769103",
+    "title": "Raldi's Crackhouse",
+    "title_attr": "Raldi's Crackhouse",
+    "developer": "Raldi's Crackhouse Team ",
+    "developer_attr": "Raldi's Crackhouse Team (@RCHTeam)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 4,
+    "href": "/games/gj/272864",
+    "title": "Game Jolt",
+    "title_attr": "Game Jolt",
+    "developer": "Game Jolt ",
+    "developer_attr": "Game Jolt (@gamejolt)",
+    "verified": true,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 5,
+    "href": "/games/thehappyhillshomicide/570127",
+    "title": "The Happyhills Homicide",
+    "title_attr": "The Happyhills Homicide",
+    "developer": "Copperbolt ",
+    "developer_attr": "Copperbolt (@copperbolt)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 6,
+    "href": "/games/the-very-organized-thief/18991",
+    "title": "The Very Organized Thief",
+    "title_attr": "The Very Organized Thief",
+    "developer": "Redefinition Games ",
+    "developer_attr": "Redefinition Games (@RedefinitionGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 7,
+    "href": "/games/asistersjourney/435648",
+    "title": "A Sister's Journey",
+    "title_attr": "A Sister's Journey",
+    "developer": "A Sister's Journey ",
+    "developer_attr": "A Sister's Journey (@SistersJourney)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 8,
+    "href": "/games/ravenfield-beta-5/166152",
+    "title": "Ravenfield (Beta 5)",
+    "title_attr": "Ravenfield (Beta 5)",
+    "developer": "SteelRaven7 ",
+    "developer_attr": "SteelRaven7 (@SteelRaven7)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 9,
+    "href": "/games/spooky-s-jump-scare-mansion/36962",
+    "title": "Spooky's Jump Scare Mansion",
+    "title_attr": "Spooky's Jump Scare Mansion",
+    "developer": "Akuma Kira ",
+    "developer_attr": "Akuma Kira (@AkumaKira)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 10,
+    "href": "/games/floating-sandbox/353572",
+    "title": "Floating Sandbox",
+    "title_attr": "Floating Sandbox",
+    "developer": "Gabriele Giuseppini ",
+    "developer_attr": "Gabriele Giuseppini (@GabrieleGiuseppini)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 11,
+    "href": "/games/baldis-basics/342754",
+    "title": "Baldi's Basics in Education and Learning",
+    "title_attr": "Baldi's Basics in Education and Learning",
+    "developer": "Basically Games ",
+    "developer_attr": "Basically Games (@BasicallyGames)",
+    "verified": true,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 12,
+    "href": "/games/path-of-shadows/26419",
+    "title": "Path of Shadows",
+    "title_attr": "Path of Shadows",
+    "developer": "Path of Shadows Team ",
+    "developer_attr": "Path of Shadows Team (@pathofshadowsteam)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 13,
+    "href": "/games/OSFE/366092",
+    "title": "One Step From Eden Demo",
+    "title_attr": "One Step From Eden Demo",
+    "developer": "tmkang ",
+    "developer_attr": "tmkang (@tmkang)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 14,
+    "href": "/games/baldis-basics-classic-remastered/602328",
+    "title": "Baldi's Basics Classic Remastered",
+    "title_attr": "Baldi's Basics Classic Remastered",
+    "developer": "Basically Games ",
+    "developer_attr": "Basically Games (@BasicallyGames)",
+    "verified": true,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 15,
+    "href": "/games/doyoucopy/295138",
+    "title": "A Gracewind Tale: Do You Copy?",
+    "title_attr": "A Gracewind Tale: Do You Copy?",
+    "developer": "Space Octopus Studios ",
+    "developer_attr": "Space Octopus Studios (@SpaceOctopusStudios)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 16,
+    "href": "/games/lgd/151330",
+    "title": "Long Gone Days",
+    "title_attr": "Long Gone Days",
+    "developer": "Bura ",
+    "developer_attr": "Bura (@burasto)",
+    "verified": false,
+    "price_amount": "$24.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 17,
+    "href": "/games/crosscode/47920",
+    "title": "CrossCode",
+    "title_attr": "CrossCode",
+    "developer": "Radical Fish Games ",
+    "developer_attr": "Radical Fish Games (@radicalfishgames)",
+    "verified": false,
+    "price_amount": "$19.98",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 18,
+    "href": "/games/baldis-basics-plus/481026",
+    "title": "Baldi's Basics Plus",
+    "title_attr": "Baldi's Basics Plus",
+    "developer": "Basically Games ",
+    "developer_attr": "Basically Games (@BasicallyGames)",
+    "verified": true,
+    "price_amount": "$9.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 19,
+    "href": "/games/TTCArchive/312596",
+    "title": "The Twisted Carnival Archives: Legacy Builds",
+    "title_attr": "The Twisted Carnival Archives: Legacy Builds",
+    "developer": "Galva_ ",
+    "developer_attr": "Galva_ (@Galva_)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 20,
+    "href": "/games/chipper-and-sons-lumber-co/96917",
+    "title": "Chipper and Sons Lumber Co.",
+    "title_attr": "Chipper and Sons Lumber Co.",
+    "developer": "Scott Cawthon ",
+    "developer_attr": "Scott Cawthon (@realscawthon)",
+    "verified": true,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 21,
+    "href": "/games/skyracket/80383",
+    "title": "Sky Racket",
+    "title_attr": "Sky Racket",
+    "developer": "DoubleDash ",
+    "developer_attr": "DoubleDash (@DoubleDash)",
+    "verified": false,
+    "price_amount": "$14.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 22,
+    "href": "/games/2volution-wip/16352",
+    "title": "2Volution WIP",
+    "title_attr": "2Volution WIP",
+    "developer": "braffolk ",
+    "developer_attr": "braffolk (@Braffolk)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 23,
+    "href": "/games/Vesselsofdecay/523700",
+    "title": "Vessels of Decay",
+    "title_attr": "Vessels of Decay",
+    "developer": "Simon Jakobsson ",
+    "developer_attr": "Simon Jakobsson (@SimonJakobsson)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 24,
+    "href": "/games/eternal-hope/153093",
+    "title": "Eternal Hope",
+    "title_attr": "Eternal Hope",
+    "developer": "Doublehit Games ",
+    "developer_attr": "Doublehit Games (@DoublehitGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 25,
+    "href": "/games/spiderheck/474440",
+    "title": "SpiderHeck",
+    "title_attr": "SpiderHeck",
+    "developer": "Neverjam ",
+    "developer_attr": "Neverjam (@Neverjam)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 26,
+    "href": "/games/therapy-with-dr-albert-krueger/539083",
+    "title": "Therapy with Dr. Albert Krueger",
+    "title_attr": "Therapy with Dr. Albert Krueger",
+    "developer": "dino999z ",
+    "developer_attr": "dino999z (@dino999z)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 27,
+    "href": "/games/maxtheunifox/545129",
+    "title": "Max the Unifox",
+    "title_attr": "Max the Unifox",
+    "developer": "DERUS ",
+    "developer_attr": "DERUS (@DERUS)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 28,
+    "href": "/games/thedarksidedetective/49420",
+    "title": "The Darkside Detective",
+    "title_attr": "The Darkside Detective",
+    "developer": "akuparagames ",
+    "developer_attr": "akuparagames (@akuparagames)",
+    "verified": true,
+    "price_amount": "$14.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 29,
+    "href": "/games/thebunnygraveyard/651214",
+    "title": "The Bunny Graveyard",
+    "title_attr": "The Bunny Graveyard",
+    "developer": "ElPichón ",
+    "developer_attr": "ElPichón (@ElPichon)",
+    "verified": false,
+    "price_amount": "$6.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 30,
+    "href": "/games/sonic/783884",
+    "title": "SONIC 2011 (Sonic.exe Official Game)",
+    "title_attr": "SONIC 2011 (Sonic.exe Official Game)",
+    "developer": "GammaEpsilon ",
+    "developer_attr": "GammaEpsilon (@GammaEpsilon)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 31,
+    "href": "/games/menagerie2/42997",
+    "title": "Menagerie II: Presentable Liberty",
+    "title_attr": "Menagerie II: Presentable Liberty",
+    "developer": "Wertpol ",
+    "developer_attr": "Wertpol (@Wertpol)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 32,
+    "href": "/games/monstersanctuary/358386",
+    "title": "Monster Sanctuary",
+    "title_attr": "Monster Sanctuary",
+    "developer": "Sersch ",
+    "developer_attr": "Sersch (@Sersch)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 33,
+    "href": "/games/Nightkeep/303200",
+    "title": "Nightkeep - Indie RPG",
+    "title_attr": "Nightkeep - Indie RPG",
+    "developer": "PixelABCD ",
+    "developer_attr": "PixelABCD (@PixelABCD)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 34,
+    "href": "/games/aurascope/501907",
+    "title": "Aurascope",
+    "title_attr": "Aurascope",
+    "developer": "Nick Oztok ",
+    "developer_attr": "Nick Oztok (@RandomNICK)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 35,
+    "href": "/games/sallyface/191854",
+    "title": "Sally Face",
+    "title_attr": "Sally Face",
+    "developer": "PortableMoose ",
+    "developer_attr": "PortableMoose (@PortableMoose)",
+    "verified": false,
+    "price_amount": "$2.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 36,
+    "href": "/games/critical-annihilation/30346",
+    "title": "Critical Annihilation",
+    "title_attr": "Critical Annihilation",
+    "developer": "Devoga ",
+    "developer_attr": "Devoga (@DestroyerST)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 37,
+    "href": "/games/neversong/229681",
+    "title": "Neversong",
+    "title_attr": "Neversong",
+    "developer": "Serenity Forge ",
+    "developer_attr": "Serenity Forge (@serenityforge)",
+    "verified": false,
+    "price_amount": "$14.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 38,
+    "href": "/games/VsRetroSpecter/646208",
+    "title": "Vs. RetroSpecter - Part Two: Infernadise",
+    "title_attr": "Vs. RetroSpecter - Part Two: Infernadise",
+    "developer": "RetroSpecter_ ",
+    "developer_attr": "RetroSpecter_ (@RetroSpecter_)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 39,
+    "href": "/games/spiritwell/442200",
+    "title": "SPIRITWELL",
+    "title_attr": "SPIRITWELL",
+    "developer": "davidchen ",
+    "developer_attr": "davidchen (@davidchen)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 40,
+    "href": "/games/Vault/389165",
+    "title": "Vault: Tomb of the King",
+    "title_attr": "Vault: Tomb of the King",
+    "developer": "Erich Preston ",
+    "developer_attr": "Erich Preston (@VaultTotK)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 41,
+    "href": "/games/darkstoryonline/164227",
+    "title": "DarkStory Online - MMORPG",
+    "title_attr": "DarkStory Online - MMORPG",
+    "developer": "BraveWolf ",
+    "developer_attr": "BraveWolf (@BraveWolf)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 42,
+    "href": "/games/imscared-a-pixelated-nightmare/10058",
+    "title": "Imscared - A Pixelated Nightmare",
+    "title_attr": "Imscared - A Pixelated Nightmare",
+    "developer": "Ivan Zanotti ",
+    "developer_attr": "Ivan Zanotti (@MyMadnessWorks)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 43,
+    "href": "/games/Down-Ward/86985",
+    "title": "Down Ward - (jam beta)",
+    "title_attr": "Down Ward - (jam beta)",
+    "developer": "fisholith ",
+    "developer_attr": "fisholith (@fisholith)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 44,
+    "href": "/games/starboyadventures/363128",
+    "title": "STARBOY ADVENTURES",
+    "title_attr": "STARBOY ADVENTURES",
+    "developer": "Guselect Productions ",
+    "developer_attr": "Guselect Productions (@guselect)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 45,
+    "href": "/games/grimmshollow/431983",
+    "title": "Grimm's Hollow ",
+    "title_attr": "Grimm's Hollow ",
+    "developer": "grimmshollow ",
+    "developer_attr": "grimmshollow (@grimmshollow)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 46,
+    "href": "/games/source-of-madness/362485",
+    "title": "Source of Madness",
+    "title_attr": "Source of Madness",
+    "developer": "CarryCastle ",
+    "developer_attr": "CarryCastle (@CarryCastle)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 47,
+    "href": "/games/underhero/266877",
+    "title": "Underhero",
+    "title_attr": "Underhero",
+    "developer": "Paper Castle ",
+    "developer_attr": "Paper Castle (@PaperCastleGames)",
+    "verified": false,
+    "price_amount": "$14.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 48,
+    "href": "/games/the-pedestrian/227555",
+    "title": "The Pedestrian",
+    "title_attr": "The Pedestrian",
+    "developer": "Skookum_Arts ",
+    "developer_attr": "Skookum_Arts (@Skookum_Arts)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 49,
+    "href": "/games/PocketMirrorclassic2016/165684",
+    "title": "Pocket Mirror Classic (2016)",
+    "title_attr": "Pocket Mirror Classic (2016)",
+    "developer": "AstralShift ",
+    "developer_attr": "AstralShift (@AstralShiftpro)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 50,
+    "href": "/games/neo/644919",
+    "title": "Friday Night Funkin': Neo [3.1 UPDATE]",
+    "title_attr": "Friday Night Funkin': Neo [3.1 UPDATE]",
+    "developer": "JellyFishEdm ",
+    "developer_attr": "JellyFishEdm (@JellyFishEdm)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 51,
+    "href": "/games/video-game-the-game/39816",
+    "title": "Video Game: The Game",
+    "title_attr": "Video Game: The Game",
+    "developer": "Guy Unger ",
+    "developer_attr": "Guy Unger (@GuyUnger)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 52,
+    "href": "/games/xanniban/745016",
+    "title": "XANNIBAN",
+    "title_attr": "XANNIBAN",
+    "developer": "NeeTroo ",
+    "developer_attr": "NeeTroo (@NeeTroo)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 53,
+    "href": "/games/PvZDelturbia/987884",
+    "title": "Plants vs. Zombies Delturbia",
+    "title_attr": "Plants vs. Zombies Delturbia",
+    "developer": "NiqKidd_ ",
+    "developer_attr": "NiqKidd_ (@NiqKidd_)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 54,
+    "href": "/games/MeatlysStorageWorld/781362",
+    "title": "Meatly's Storage World",
+    "title_attr": "Meatly's Storage World",
+    "developer": "ClubMeatly ",
+    "developer_attr": "ClubMeatly (@ClubMeatly)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 55,
+    "href": "/games/pw/110427",
+    "title": "Project Wheels",
+    "title_attr": "Project Wheels",
+    "developer": "haktic ",
+    "developer_attr": "haktic (@haktic)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 56,
+    "href": "/games/BoundByBlades/373752",
+    "title": "Bound By Blades",
+    "title_attr": "Bound By Blades",
+    "developer": "Zethyn ",
+    "developer_attr": "Zethyn (@Zethyn)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 57,
+    "href": "/games/fallenkingdom/875074",
+    "title": "Fallen Kingdom: a Mario PC Port Retake",
+    "title_attr": "Fallen Kingdom: a Mario PC Port Retake",
+    "developer": "Marco Antonio ",
+    "developer_attr": "Marco Antonio (@Marco_Antonio)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 58,
+    "href": "/games/horrorvale/366063",
+    "title": "HorrorVale",
+    "title_attr": "HorrorVale",
+    "developer": "BatWorks Software ",
+    "developer_attr": "BatWorks Software (@BatWorks)",
+    "verified": false,
+    "price_amount": "$15.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 59,
+    "href": "/games/bad_dream_series/20494",
+    "title": "Bad Dream: Series",
+    "title_attr": "Bad Dream: Series",
+    "developer": "Desert Fox ",
+    "developer_attr": "Desert Fox (@DesertFoxSoftware)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 60,
+    "href": "/games/sushido/79747",
+    "title": "Sushido",
+    "title_attr": "Sushido",
+    "developer": "Diptoman ",
+    "developer_attr": "Diptoman (@Diptoman)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 61,
+    "href": "/games/Cursed-omelette/632000",
+    "title": "Проклятый омлет (Cursed Omelette)",
+    "title_attr": "Проклятый омлет (Cursed Omelette)",
+    "developer": "Echostone Projects ",
+    "developer_attr": "Echostone Projects (@echostone)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 62,
+    "href": "/games/Eldritchvania/415163",
+    "title": "Eldritchvania",
+    "title_attr": "Eldritchvania",
+    "developer": "DeathCount Games ",
+    "developer_attr": "DeathCount Games (@DeathCountGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 63,
+    "href": "/games/Mike-Game/677985",
+    "title": "Deltarune Chapter 3 - Mike's Big Showdown",
+    "title_attr": "Deltarune Chapter 3 - Mike's Big Showdown",
+    "developer": "Sad Bread ",
+    "developer_attr": "Sad Bread (@Sad_Bread_Official)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 64,
+    "href": "/games/soniceditrom/830784",
+    "title": "SonicEDIT.rom - EYX (Official)",
+    "title_attr": "SonicEDIT.rom - EYX (Official)",
+    "developer": "Kaua16 ",
+    "developer_attr": "Kaua16 (@Kaua16)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 65,
+    "href": "/games/roguelight/31467",
+    "title": "Roguelight",
+    "title_attr": "Roguelight",
+    "developer": "Daniel Linssen ",
+    "developer_attr": "Daniel Linssen (@managore)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 66,
+    "href": "/games/AgeOfAincrad/44863",
+    "title": "Age of Aincrad (Sword Art Online Inspired MMOARPG)",
+    "title_attr": "Age of Aincrad (Sword Art Online Inspired MMOARPG)",
+    "developer": "Age of Aincrad ",
+    "developer_attr": "Age of Aincrad (@ageofaincrad)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 67,
+    "href": "/games/bitsturbed/139467",
+    "title": "Bitsturbed",
+    "title_attr": "Bitsturbed",
+    "developer": "TristanD ",
+    "developer_attr": "TristanD (@twixn)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 68,
+    "href": "/games/neontail/333354",
+    "title": "Neon Tail",
+    "title_attr": "Neon Tail",
+    "developer": "rocketjuicegame ",
+    "developer_attr": "rocketjuicegame (@rocketjuicegame)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 69,
+    "href": "/games/thisbitchisolddontfollowthisihateyoualeihateyouale/710045",
+    "title": "green sans old page",
+    "title_attr": "green sans old page",
+    "developer": "AleAtorio3_ ",
+    "developer_attr": "AleAtorio3_ (@AleAtorio3Dw)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 70,
+    "href": "/games/dude-stop/88613",
+    "title": "Dude, Stop",
+    "title_attr": "Dude, Stop",
+    "developer": "Team HalfBeard ",
+    "developer_attr": "Team HalfBeard (@TeamHalfBeard)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 71,
+    "href": "/games/backrooms/727199",
+    "title": "The Backrooms: Realism",
+    "title_attr": "The Backrooms: Realism",
+    "developer": "Obsidious ",
+    "developer_attr": "Obsidious (@Obsidious)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 72,
+    "href": "/games/goodnightknight/323977",
+    "title": "Good Night, Knight",
+    "title_attr": "Good Night, Knight",
+    "developer": "KnightDevRedEmber ",
+    "developer_attr": "KnightDevRedEmber (@KnightDevRedEmber)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 73,
+    "href": "/games/sara-is-missing/201456",
+    "title": "Sara is Missing",
+    "title_attr": "Sara is Missing",
+    "developer": "Monsoon Lab ",
+    "developer_attr": "Monsoon Lab (@monsoonlab)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 74,
+    "href": "/games/DarkFracture/467016",
+    "title": "Dark Fracture",
+    "title_attr": "Dark Fracture",
+    "developer": "Twisted II Studio ",
+    "developer_attr": "Twisted II Studio (@DarkFracture)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 75,
+    "href": "/games/TD2DR_Sonic/919101",
+    "title": "Sonic.exe The Disaster 2D Remake X SONIC (ANDROID UPDATE)",
+    "title_attr": "Sonic.exe The Disaster 2D Remake X SONIC (ANDROID UPDATE)",
+    "developer": "Renx Diamond ",
+    "developer_attr": "Renx Diamond (@RenxTheHedgehog)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 76,
+    "href": "/games/Roseandlocket/473988",
+    "title": "Rose & Locket",
+    "title_attr": "Rose & Locket",
+    "developer": "WhistlingWizard ",
+    "developer_attr": "WhistlingWizard (@WhistlingWizard)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 77,
+    "href": "/games/simulacrum_chapter_one/233384",
+    "title": "Simulacrum - Chapter One",
+    "title_attr": "Simulacrum - Chapter One",
+    "developer": "Prymordium ",
+    "developer_attr": "Prymordium (@Prymordium)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 78,
+    "href": "/games/night-blights/75266",
+    "title": "Night Blights",
+    "title_attr": "Night Blights",
+    "developer": "Hot Cross ",
+    "developer_attr": "Hot Cross (@Hot_Cross)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 79,
+    "href": "/games/windowframe/142664",
+    "title": "windowframe",
+    "title_attr": "windowframe",
+    "developer": "Daniel Linssen ",
+    "developer_attr": "Daniel Linssen (@managore)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 80,
+    "href": "/games/pvzdlceditionmod/1009738",
+    "title": "Plants vs. Zombies: DLC Edition Mod",
+    "title_attr": "Plants vs. Zombies: DLC Edition Mod",
+    "developer": "PvZDLCMod ",
+    "developer_attr": "PvZDLCMod (@PvZDLCMod)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 81,
+    "href": "/games/andysapplefarm/635819",
+    "title": "Andy's Apple Farm",
+    "title_attr": "Andy's Apple Farm",
+    "developer": "M36Games ",
+    "developer_attr": "M36Games (@M36Games)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 82,
+    "href": "/games/Sonic-Exe-One-More-Time-Repixeled/909360",
+    "title": "Sonic exe One More Time Repixeled",
+    "title_attr": "Sonic exe One More Time Repixeled",
+    "developer": "Mr Pixel Productions ",
+    "developer_attr": "Mr Pixel Productions (@MrPixelGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 83,
+    "href": "/games/eekgames/239616",
+    "title": "House Party",
+    "title_attr": "House Party",
+    "developer": "Eek! Games ",
+    "developer_attr": "Eek! Games (@EekGames)",
+    "verified": false,
+    "price_amount": "$24.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 84,
+    "href": "/games/SlayBells/859529",
+    "title": "TEAM SLAY-BELLS",
+    "title_attr": "TEAM SLAY-BELLS",
+    "developer": "Miles Games ",
+    "developer_attr": "Miles Games (@Miles_Games)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 85,
+    "href": "/games/7days/14592",
+    "title": "7Days",
+    "title_attr": "7Days",
+    "developer": "Revolab ",
+    "developer_attr": "Revolab (@revolab)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 86,
+    "href": "/games/dead-knight/44520",
+    "title": "Dead Knight",
+    "title_attr": "Dead Knight",
+    "developer": "backterria ",
+    "developer_attr": "backterria (@backterria)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 87,
+    "href": "/games/undertale-yellow-justice-resolves/1020673",
+    "title": "Undertale Yellow: Justice Resolves",
+    "title_attr": "Undertale Yellow: Justice Resolves",
+    "developer": "Team FoxByte ",
+    "developer_attr": "Team FoxByte (@Team-FoxByte)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 88,
+    "href": "/games/eggnogg/42742",
+    "title": "EGGNOGG+",
+    "title_attr": "EGGNOGG+",
+    "developer": "madgarden ",
+    "developer_attr": "madgarden (@madgarden)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 89,
+    "href": "/games/realm-of-rulers/222904",
+    "title": "Realm of Rulers",
+    "title_attr": "Realm of Rulers",
+    "developer": "Alchemical Interactive ",
+    "developer_attr": "Alchemical Interactive (@AlchemicalInteractive)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 90,
+    "href": "/games/ariettaofspirits/438737",
+    "title": "Arietta of Spirits",
+    "title_attr": "Arietta of Spirits",
+    "developer": "Third Spirit Games ",
+    "developer_attr": "Third Spirit Games (@AriettaOfSpirits)",
+    "verified": false,
+    "price_amount": "$14.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 91,
+    "href": "/games/katinsvet/531215",
+    "title": "Kátin Svět",
+    "title_attr": "Kátin Svět",
+    "developer": "Matanoj ",
+    "developer_attr": "Matanoj (@Matanoj)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 92,
+    "href": "/games/nanotale/383451",
+    "title": "Nanotale - Typing Chronicles",
+    "title_attr": "Nanotale - Typing Chronicles",
+    "developer": "Fishing Cactus ",
+    "developer_attr": "Fishing Cactus (@FishingCactus)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 93,
+    "href": "/games/FuryUnleashed/514344",
+    "title": "Fury Unleashed",
+    "title_attr": "Fury Unleashed",
+    "developer": "Awesome Games Studio ",
+    "developer_attr": "Awesome Games Studio (@AWGS)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 94,
+    "href": "/games/fridaynightdustin/792680",
+    "title": "FRIDAY NIGHT DUSTIN' - (DEMO)",
+    "title_attr": "FRIDAY NIGHT DUSTIN' - (DEMO)",
+    "developer": "Chezzar ",
+    "developer_attr": "Chezzar (@Chezzar)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 95,
+    "href": "/games/monsterworldreborn/881563",
+    "title": "Monster World: Back To The Gardens",
+    "title_attr": "Monster World: Back To The Gardens",
+    "developer": "Panda-Fake ",
+    "developer_attr": "Panda-Fake (@Panda-Fake)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 96,
+    "href": "/games/world-of-contraptions/513738",
+    "title": "World of Contraptions",
+    "title_attr": "World of Contraptions",
+    "developer": "JulioCesar_DEV ",
+    "developer_attr": "JulioCesar_DEV (@juliocdep)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 97,
+    "href": "/games/dungeonnightmares/25444",
+    "title": "Dungeon Nightmares",
+    "title_attr": "Dungeon Nightmares",
+    "developer": "K Monkey ",
+    "developer_attr": "K Monkey (@kmonkey)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 98,
+    "href": "/games/OrchestraTheBrassFate/516526",
+    "title": "Orchestra: The Brass Fate",
+    "title_attr": "Orchestra: The Brass Fate",
+    "developer": "Ynamite ",
+    "developer_attr": "Ynamite (@PikaDynamite)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 99,
+    "href": "/games/fran-bow/85944",
+    "title": "Fran Bow",
+    "title_attr": "Fran Bow",
+    "developer": "Killmonday Games ",
+    "developer_attr": "Killmonday Games (@Killmondaygames)",
+    "verified": false,
+    "price_amount": "$14.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 100,
+    "href": "/games/the-desolate-room/96922",
+    "title": "The Desolate Room",
+    "title_attr": "The Desolate Room",
+    "developer": "Scott Cawthon ",
+    "developer_attr": "Scott Cawthon (@realscawthon)",
+    "verified": true,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 101,
+    "href": "/games/doitforme/403211",
+    "title": "Do It For Me",
+    "title_attr": "Do It For Me",
+    "developer": "Lixian ",
+    "developer_attr": "Lixian (@Lixian)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 102,
+    "href": "/games/i-saw-her-standing-there/19869",
+    "title": "i saw her standing there",
+    "title_attr": "i saw her standing there",
+    "developer": "Curiobot ",
+    "developer_attr": "Curiobot (@nickyonge)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 103,
+    "href": "/games/sonicdrift16bit/859428",
+    "title": "Sonic Drift 16-bit",
+    "title_attr": "Sonic Drift 16-bit",
+    "developer": "NoahNCopeland ",
+    "developer_attr": "NoahNCopeland (@NoahNCopeland)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 104,
+    "href": "/games/everhood/374164",
+    "title": "Everhood",
+    "title_attr": "Everhood",
+    "developer": "Foreign Gnomes ",
+    "developer_attr": "Foreign Gnomes (@EverhoodDev)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 105,
+    "href": "/games/ERROR422/525660",
+    "title": "ERROR422",
+    "title_attr": "ERROR422",
+    "developer": "lawe1r ",
+    "developer_attr": "lawe1r (@lawe1r)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 106,
+    "href": "/games/super-adventure-pals/22257",
+    "title": "Super Adventure Pals",
+    "title_attr": "Super Adventure Pals",
+    "developer": "Massive Monster ",
+    "developer_attr": "Massive Monster (@MassiveMonster)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 107,
+    "href": "/games/lisa-the-pointless/221705",
+    "title": "LISA: The Pointless",
+    "title_attr": "LISA: The Pointless",
+    "developer": "EdvinasKandrotas ",
+    "developer_attr": "EdvinasKandrotas (@EdvinasKandrotas)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 108,
+    "href": "/games/grime/531138",
+    "title": "GRIME",
+    "title_attr": "GRIME",
+    "developer": "akuparagames ",
+    "developer_attr": "akuparagames (@akuparagames)",
+    "verified": true,
+    "price_amount": "$24.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 109,
+    "href": "/games/deiz/5995",
+    "title": "deIz",
+    "title_attr": "deIz",
+    "developer": "Mike Inel ",
+    "developer_attr": "Mike Inel (@Mikeinel)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 110,
+    "href": "/games/vanish/29440",
+    "title": "VANISH",
+    "title_attr": "VANISH",
+    "developer": "3DrunkMen ",
+    "developer_attr": "3DrunkMen (@3DrunkMen)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 111,
+    "href": "/games/human/196039",
+    "title": "HUMAN",
+    "title_attr": "HUMAN",
+    "developer": "SpektraulStudios ",
+    "developer_attr": "SpektraulStudios (@SpektraulStudios)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 112,
+    "href": "/games/pause-ahead/19416",
+    "title": "Pause Ahead",
+    "title_attr": "Pause Ahead",
+    "developer": "Aski ",
+    "developer_attr": "Aski (@Aski)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 113,
+    "href": "/games/spamton-restitched/753983",
+    "title": "Deltarune - Spamton Restitched",
+    "title_attr": "Deltarune - Spamton Restitched",
+    "developer": "Sad Bread ",
+    "developer_attr": "Sad Bread (@Sad_Bread_Official)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 114,
+    "href": "/games/goldenLight/474999",
+    "title": "Golden Light - Old Demo",
+    "title_attr": "Golden Light - Old Demo",
+    "developer": "Mister Pink ",
+    "developer_attr": "Mister Pink (@MisterPink)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 115,
+    "href": "/games/overpowered/39565",
+    "title": "OverPowered",
+    "title_attr": "OverPowered",
+    "developer": "Aski ",
+    "developer_attr": "Aski (@Aski)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 116,
+    "href": "/games/LateNightMop/751824",
+    "title": "Late Night Mop",
+    "title_attr": "Late Night Mop",
+    "developer": "Lixian ",
+    "developer_attr": "Lixian (@Lixian)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 117,
+    "href": "/games/residentevilvillagecrisis/620678",
+    "title": "Resident Evil Village: Crisis",
+    "title_attr": "Resident Evil Village: Crisis",
+    "developer": "renzk ",
+    "developer_attr": "renzk (@renzk)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 118,
+    "href": "/games/NBR_UIM/516580",
+    "title": "Sonic.Exe: Nightmare Beginning Remake",
+    "title_attr": "Sonic.Exe: Nightmare Beginning Remake",
+    "developer": "JaizKoys ",
+    "developer_attr": "JaizKoys (@JaizKoys)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 119,
+    "href": "/games/calm-time/19354",
+    "title": "Calm Time",
+    "title_attr": "Calm Time",
+    "developer": "GoosEntertainment ",
+    "developer_attr": "GoosEntertainment (@GoosEntertainment)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 120,
+    "href": "/games/openspades/46984",
+    "title": "OpenSpades",
+    "title_attr": "OpenSpades",
+    "developer": "YVT ",
+    "developer_attr": "YVT (@yvt)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 121,
+    "href": "/games/mrhoppsplayhouse/442073",
+    "title": "Mr. Hopp's Playhouse",
+    "title_attr": "Mr. Hopp's Playhouse",
+    "developer": "MOONBIT ",
+    "developer_attr": "MOONBIT (@MoonbitGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 122,
+    "href": "/games/toribash/24683",
+    "title": "Toribash",
+    "title_attr": "Toribash",
+    "developer": "Nabi Studios ",
+    "developer_attr": "Nabi Studios (@nabistudios)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 123,
+    "href": "/games/UltimateChickenHorse/62088",
+    "title": "Ultimate Chicken Horse (OLD KICKSTARTER DEMO)",
+    "title_attr": "Ultimate Chicken Horse (OLD KICKSTARTER DEMO)",
+    "developer": "Clever Endeavour Games ",
+    "developer_attr": "Clever Endeavour Games (@CleverEndeavourGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 124,
+    "href": "/games/Sinking-Iron/808570",
+    "title": "Sinking Iron",
+    "title_attr": "Sinking Iron",
+    "developer": "Lixian ",
+    "developer_attr": "Lixian (@Lixian)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 125,
+    "href": "/games/deeper-sleep/17734",
+    "title": "Deeper Sleep",
+    "title_attr": "Deeper Sleep",
+    "developer": "scriptwelder ",
+    "developer_attr": "scriptwelder (@scriptwelder)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 126,
+    "href": "/games/heart-star/37134",
+    "title": "Heart Star",
+    "title_attr": "Heart Star",
+    "developer": "AdventureIslands ",
+    "developer_attr": "AdventureIslands (@AdventureIslands)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 127,
+    "href": "/games/projectr/865471",
+    "title": "Angry Birds Project R",
+    "title_attr": "Angry Birds Project R",
+    "developer": "Swine Studios ",
+    "developer_attr": "Swine Studios (@ABDirect)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 128,
+    "href": "/games/no-one-has-to-die/14133",
+    "title": "no-one has to die.",
+    "title_attr": "no-one has to die.",
+    "developer": "SammyBloo ",
+    "developer_attr": "SammyBloo (@SammyBloo)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 129,
+    "href": "/games/vagrus/352743",
+    "title": "Vagrus - The Riven Realms",
+    "title_attr": "Vagrus - The Riven Realms",
+    "developer": "Lost Pilgrims Studio ",
+    "developer_attr": "Lost Pilgrims Studio (@LostPilgrims)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 130,
+    "href": "/games/boringman/18422",
+    "title": "Boring Man - Online Tactical Stickman Combat",
+    "title_attr": "Boring Man - Online Tactical Stickman Combat",
+    "developer": "Spasman ",
+    "developer_attr": "Spasman (@Spasman)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 131,
+    "href": "/games/left-alone/40551",
+    "title": "Left Alone",
+    "title_attr": "Left Alone",
+    "developer": "VolumetricGames ",
+    "developer_attr": "VolumetricGames (@Volumetric_Games)",
+    "verified": false,
+    "price_amount": "$6.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 132,
+    "href": "/games/the-black-heart/14718",
+    "title": "The Black Heart",
+    "title_attr": "The Black Heart",
+    "developer": "Andrés Borghi ",
+    "developer_attr": "Andrés Borghi (@andresborghi)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 133,
+    "href": "/games/clann/391528",
+    "title": "Clan N",
+    "title_attr": "Clan N",
+    "developer": "Creamative ",
+    "developer_attr": "Creamative (@Creamative)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 134,
+    "href": "/games/schwarzerblitz/242456",
+    "title": "Schwarzerblitz",
+    "title_attr": "Schwarzerblitz",
+    "developer": "Andrea \"Jens\" Demetrio ",
+    "developer_attr": "Andrea \"Jens\" Demetrio (@AndreaJens)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 135,
+    "href": "/games/undertale-cyan/859069",
+    "title": "UNDERTALE CYAN",
+    "title_attr": "UNDERTALE CYAN",
+    "developer": "deli ",
+    "developer_attr": "deli (@delicioushazokie)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 136,
+    "href": "/games/the-wild-eight/150978",
+    "title": "The Wild Eight",
+    "title_attr": "The Wild Eight",
+    "developer": "HypeTrain ",
+    "developer_attr": "HypeTrain (@HypeTrain)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 137,
+    "href": "/games/where-is-my-hammer/39931",
+    "title": "Where Is My Hammer",
+    "title_attr": "Where Is My Hammer",
+    "developer": "TocoGames ",
+    "developer_attr": "TocoGames (@Davision)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 138,
+    "href": "/games/imaginelifetimes/348701",
+    "title": "Imagine Lifetimes",
+    "title_attr": "Imagine Lifetimes",
+    "developer": "Frycandle ",
+    "developer_attr": "Frycandle (@Frycandle)",
+    "verified": false,
+    "price_amount": "$5.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 139,
+    "href": "/games/InfinitePizza/567814",
+    "title": "Infinite Pizza",
+    "title_attr": "Infinite Pizza",
+    "developer": "TocoGames ",
+    "developer_attr": "TocoGames (@Davision)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 140,
+    "href": "/games/this-is-forever/96994",
+    "title": "This Is Forever",
+    "title_attr": "This Is Forever",
+    "developer": "Yokashi Games ",
+    "developer_attr": "Yokashi Games (@HKFiftyOne)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 141,
+    "href": "/games/eyes-the-horror-game/12275",
+    "title": "Eyes - the horror game",
+    "title_attr": "Eyes - the horror game",
+    "developer": "Paulina Purecka ",
+    "developer_attr": "Paulina Purecka (@ynka)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 142,
+    "href": "/games/rwby-vale-of-darkness/87240",
+    "title": "RWBY: Vale of Darkness",
+    "title_attr": "RWBY: Vale of Darkness",
+    "developer": "HoboZone Games ",
+    "developer_attr": "HoboZone Games (@HoboZone_Games)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 143,
+    "href": "/games/Pecaminosa/473416",
+    "title": "Pecaminosa",
+    "title_attr": "Pecaminosa",
+    "developer": "CerealGames ",
+    "developer_attr": "CerealGames (@CerealGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 144,
+    "href": "/games/Banned-Memories-Yamanashi/78205",
+    "title": "Banned Memories: Yamanashi",
+    "title_attr": "Banned Memories: Yamanashi",
+    "developer": "Noah Pauw ",
+    "developer_attr": "Noah Pauw (@GamingEngineer)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 145,
+    "href": "/games/cookingana/433963",
+    "title": "Cooking Ana",
+    "title_attr": "Cooking Ana",
+    "developer": "gemaplysrealtriste ",
+    "developer_attr": "gemaplysrealtriste (@gemaplysrealtriste)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 146,
+    "href": "/games/ThoseWhoRemain/342066",
+    "title": "Those Who Remain",
+    "title_attr": "Those Who Remain",
+    "developer": "camel101 ",
+    "developer_attr": "camel101 (@camel101)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 147,
+    "href": "/games/saikonosutoka/534842",
+    "title": "Saiko no sutoka",
+    "title_attr": "Saiko no sutoka",
+    "developer": "habupain ",
+    "developer_attr": "habupain (@habupain)",
+    "verified": false,
+    "price_amount": "$4",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 148,
+    "href": "/games/theropods/58684",
+    "title": "Theropods",
+    "title_attr": "Theropods",
+    "developer": "Kostas Skiftas ",
+    "developer_attr": "Kostas Skiftas (@Valerofond)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 149,
+    "href": "/games/lightfall/68206",
+    "title": "Light Fall",
+    "title_attr": "Light Fall",
+    "developer": "BishopGames ",
+    "developer_attr": "BishopGames (@BishopGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 150,
+    "href": "/games/Zenteku/546165",
+    "title": "Demon Slayer",
+    "title_attr": "Demon Slayer",
+    "developer": "Zenteku ",
+    "developer_attr": "Zenteku (@Zenteku)",
+    "verified": false,
+    "price_amount": "$11.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 151,
+    "href": "/games/infectonator-survivors/16941",
+    "title": "Infectonator : Survivors",
+    "title_attr": "Infectonator : Survivors",
+    "developer": "Toge Productions - Kris ",
+    "developer_attr": "Toge Productions - Kris (@kerissakti)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 152,
+    "href": "/games/GrannyRecaptured/967513",
+    "title": "Granny: Recaptured",
+    "title_attr": "Granny: Recaptured",
+    "developer": "Buttery Stancakes ",
+    "developer_attr": "Buttery Stancakes (@ButteryStancakes)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 153,
+    "href": "/games/i-see-you/13843",
+    "title": "I See You",
+    "title_attr": "I See You",
+    "developer": "CatOverlord ",
+    "developer_attr": "CatOverlord (@catoverlord)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 154,
+    "href": "/games/muddy-heights/39301",
+    "title": "Muddy Heights",
+    "title_attr": "Muddy Heights",
+    "developer": "Zathalos ",
+    "developer_attr": "Zathalos (@Zathalos)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 155,
+    "href": "/games/victoryheatrally/535114",
+    "title": "Victory Heat Rally",
+    "title_attr": "Victory Heat Rally",
+    "developer": "skydevilpalm ",
+    "developer_attr": "skydevilpalm (@skydevilpalm)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 156,
+    "href": "/games/stc/280187",
+    "title": "Slendrina the Cellar",
+    "title_attr": "Slendrina the Cellar",
+    "developer": "DVloper ",
+    "developer_attr": "DVloper (@DVloper)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 157,
+    "href": "/games/lurking/26289",
+    "title": "Lurking",
+    "title_attr": "Lurking",
+    "developer": "LurkingGame ",
+    "developer_attr": "LurkingGame (@lurkinggame)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 158,
+    "href": "/games/CHROMATOSE/397553",
+    "title": "CHROMATOSE",
+    "title_attr": "CHROMATOSE",
+    "developer": "ChromatoseDev ",
+    "developer_attr": "ChromatoseDev (@ChromatoseDev)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 159,
+    "href": "/games/time-to-morp/518707",
+    "title": "Time to Morp",
+    "title_attr": "Time to Morp",
+    "developer": "Team HalfBeard ",
+    "developer_attr": "Team HalfBeard (@TeamHalfBeard)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 160,
+    "href": "/games/only-if/19230",
+    "title": "Only if",
+    "title_attr": "Only if",
+    "developer": "3rd Book ",
+    "developer_attr": "3rd Book (@Fromfame)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 161,
+    "href": "/games/vincent-the-secret-of-myers/526772",
+    "title": "Vincent: The Secret of Myers",
+    "title_attr": "Vincent: The Secret of Myers",
+    "developer": "dino999z ",
+    "developer_attr": "dino999z (@dino999z)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 162,
+    "href": "/games/zoe/336363",
+    "title": "ZOE Begone!",
+    "title_attr": "ZOE Begone!",
+    "developer": "Retchy ",
+    "developer_attr": "Retchy (@Retchy)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 163,
+    "href": "/games/FNF-Vs-the-glitched-legends/724910",
+    "title": "FNF: Vs GLITCHED LEGENDS DARK LEGACY: THE FRIDAY UPDATE",
+    "title_attr": "FNF: Vs GLITCHED LEGENDS DARK LEGACY: THE FRIDAY UPDATE",
+    "developer": "Dusttoybonnie ",
+    "developer_attr": "Dusttoybonnie (@Dusttoybonnie)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 164,
+    "href": "/games/uncanny/948260",
+    "title": "Undertale: Uncanny",
+    "title_attr": "Undertale: Uncanny",
+    "developer": "Vinesoft ",
+    "developer_attr": "Vinesoft (@Vinesoft)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 165,
+    "href": "/games/emily-is-away/124136",
+    "title": "Emily is Away",
+    "title_attr": "Emily is Away",
+    "developer": "kyleseeley23 ",
+    "developer_attr": "kyleseeley23 (@kyleseeley23)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 166,
+    "href": "/games/mirrorlayers/208588",
+    "title": "Mirror Layers - Asylum Jam Version",
+    "title_attr": "Mirror Layers - Asylum Jam Version",
+    "developer": "Revolab ",
+    "developer_attr": "Revolab (@revolab)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 167,
+    "href": "/games/ultra_adhd/196945",
+    "title": "ULTRA ADHD",
+    "title_attr": "ULTRA ADHD",
+    "developer": "Dancing_Engie ",
+    "developer_attr": "Dancing_Engie (@Dancing_Engie)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 168,
+    "href": "/games/LightFairytale/191545",
+    "title": "Light Fairytale",
+    "title_attr": "Light Fairytale",
+    "developer": "nekodotworks ",
+    "developer_attr": "nekodotworks (@nekodotworks)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 169,
+    "href": "/games/soniceditableromarchive/837013",
+    "title": "Sonic the Hedgehog: Editable ROM - EYX (archive)",
+    "title_attr": "Sonic the Hedgehog: Editable ROM - EYX (archive)",
+    "developer": "the archiver ",
+    "developer_attr": "the archiver (@seasluggames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 170,
+    "href": "/games/emptysoul/53589",
+    "title": "Empty Soul",
+    "title_attr": "Empty Soul",
+    "developer": "ClorithStudio ",
+    "developer_attr": "ClorithStudio (@clorithstudio)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 171,
+    "href": "/games/myfriendisaraven/461136",
+    "title": "My Friend is a Raven",
+    "title_attr": "My Friend is a Raven",
+    "developer": "TwoStarGames ",
+    "developer_attr": "TwoStarGames (@TwoStarGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 172,
+    "href": "/games/notes-of-obsession/155503",
+    "title": "Notes Of Obsession",
+    "title_attr": "Notes Of Obsession",
+    "developer": "CreakyStairs ",
+    "developer_attr": "CreakyStairs (@CreakyStairs)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 173,
+    "href": "/games/you-left-me/335535",
+    "title": "YOU LEFT ME.",
+    "title_attr": "YOU LEFT ME.",
+    "developer": "Angela He ",
+    "developer_attr": "Angela He (@Zephy0)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 174,
+    "href": "/games/which/1523",
+    "title": "Which",
+    "title_attr": "Which",
+    "developer": "Mike Inel ",
+    "developer_attr": "Mike Inel (@Mikeinel)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 175,
+    "href": "/games/Junkil/788602",
+    "title": "[DELTARUNE: Chapter Rewritten] - The Junkil Show",
+    "title_attr": "[DELTARUNE: Chapter Rewritten] - The Junkil Show",
+    "developer": "YeetusOfficial ",
+    "developer_attr": "YeetusOfficial (@YeetusOfficial)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 176,
+    "href": "/games/1/564312",
+    "title": "Depper Jar",
+    "title_attr": "Depper Jar",
+    "developer": "Tortas Max ",
+    "developer_attr": "Tortas Max (@TortasMax)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 177,
+    "href": "/games/toodeeAndTopdee/499880",
+    "title": "Toodee and Topdee",
+    "title_attr": "Toodee and Topdee",
+    "developer": "dietzribi ",
+    "developer_attr": "dietzribi (@dietzribi)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 178,
+    "href": "/games/thehappyhillshomicide2/883945",
+    "title": "The Happyhills Homicide 2 - Out For Blood (Full Game)",
+    "title_attr": "The Happyhills Homicide 2 - Out For Blood (Full Game)",
+    "developer": "Copperbolt ",
+    "developer_attr": "Copperbolt (@copperbolt)",
+    "verified": false,
+    "price_amount": "$2.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 179,
+    "href": "/games/WindysWonderLand/440452",
+    "title": "Windy's WonderLand",
+    "title_attr": "Windy's WonderLand",
+    "developer": "BA Visuals ",
+    "developer_attr": "BA Visuals (@BA_Visuals)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 180,
+    "href": "/games/kiwi-64/33914",
+    "title": "Kiwi 64",
+    "title_attr": "Kiwi 64",
+    "developer": "Siactro ",
+    "developer_attr": "Siactro (@Marcus_Siactro)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 181,
+    "href": "/games/pitch-black/53456",
+    "title": "Pitch Black",
+    "title_attr": "Pitch Black",
+    "developer": "Luiiferu★ ",
+    "developer_attr": "Luiiferu★ (@Luiiferu24)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 182,
+    "href": "/games/wpwa/471906",
+    "title": "When The Past Was Around - Prologue",
+    "title_attr": "When The Past Was Around - Prologue",
+    "developer": "Mojiken Studio ",
+    "developer_attr": "Mojiken Studio (@mojiken)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 183,
+    "href": "/games/don-t-escape-2/48095",
+    "title": "Don't Escape 2",
+    "title_attr": "Don't Escape 2",
+    "developer": "scriptwelder ",
+    "developer_attr": "scriptwelder (@scriptwelder)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 184,
+    "href": "/games/minotaur/182778",
+    "title": "Minotaur",
+    "title_attr": "Minotaur",
+    "developer": "u7committee ",
+    "developer_attr": "u7committee (@u7committee)",
+    "verified": false,
+    "price_amount": "$14.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 185,
+    "href": "/games/a-small-talk-at-the-back-of-beyond/15533",
+    "title": "A small talk at the back of beyond",
+    "title_attr": "A small talk at the back of beyond",
+    "developer": "scriptwelder ",
+    "developer_attr": "scriptwelder (@scriptwelder)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 186,
+    "href": "/games/werewolf-tycoon/41745",
+    "title": "Werewolf Tycoon",
+    "title_attr": "Werewolf Tycoon",
+    "developer": "Joe Williamson ",
+    "developer_attr": "Joe Williamson (@JoeCreates)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 187,
+    "href": "/games/3_AM_At_The_Krusty_Krab/316892",
+    "title": "3 AM at The Krusty Krab",
+    "title_attr": "3 AM at The Krusty Krab",
+    "developer": "Dave_Microwaves_Games ",
+    "developer_attr": "Dave_Microwaves_Games (@Dave_Microwaves_Games)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 188,
+    "href": "/games/monstersmortals/510886",
+    "title": "Dark Deception: Monsters & Mortals",
+    "title_attr": "Dark Deception: Monsters & Mortals",
+    "developer": "Glowstick Entertainment ",
+    "developer_attr": "Glowstick Entertainment (@GlowstickEntertainment)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 189,
+    "href": "/games/bernband/34864",
+    "title": "Bernband",
+    "title_attr": "Bernband",
+    "developer": "Tom ",
+    "developer_attr": "Tom (@Tum)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 190,
+    "href": "/games/KronikiElevena/297718",
+    "title": "Kroniki Elevena",
+    "title_attr": "Kroniki Elevena",
+    "developer": "The Graterdog Studio ",
+    "developer_attr": "The Graterdog Studio (@TheGraterDog)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 191,
+    "href": "/games/gods-will-be-watching/14351",
+    "title": "Gods Will Be Watching",
+    "title_attr": "Gods Will Be Watching",
+    "developer": "Deconstructeam ",
+    "developer_attr": "Deconstructeam (@Deconstructeam)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 192,
+    "href": "/games/PlayCakeBash/467973",
+    "title": "Cake Bash",
+    "title_attr": "Cake Bash",
+    "developer": "Coatsink ",
+    "developer_attr": "Coatsink (@Coatsink)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 193,
+    "href": "/games/SonicExeTheStoneOfDarkness/383860",
+    "title": "Sonic.exe The Stone of Darkness",
+    "title_attr": "Sonic.exe The Stone of Darkness",
+    "developer": "Hamster Мan ",
+    "developer_attr": "Hamster Мan (@Hamster-Man)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 194,
+    "href": "/games/manaspark/146969",
+    "title": "Mana Spark",
+    "title_attr": "Mana Spark",
+    "developer": "BEHEMUTT ",
+    "developer_attr": "BEHEMUTT (@BEHEMUTT)",
+    "verified": false,
+    "price_amount": "$11.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 195,
+    "href": "/games/destroy-the-porn/12256",
+    "title": "Destroy the Porn",
+    "title_attr": "Destroy the Porn",
+    "developer": "Ink ",
+    "developer_attr": "Ink (@Ink)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 196,
+    "href": "/games/inverto/15313",
+    "title": "Inverto",
+    "title_attr": "Inverto",
+    "developer": "GravityBox ",
+    "developer_attr": "GravityBox (@defaxer)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 197,
+    "href": "/games/The_Designers_Curse/420595",
+    "title": "The Designer's Curse",
+    "title_attr": "The Designer's Curse",
+    "developer": "CBGames ",
+    "developer_attr": "CBGames (@cbgames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 198,
+    "href": "/games/PAPER_TANKS/474788",
+    "title": "PAPER TANKS",
+    "title_attr": "PAPER TANKS",
+    "developer": "CHILL & PLAY 🍀 ",
+    "developer_attr": "CHILL & PLAY 🍀 (@CHILL_NPLAY)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 199,
+    "href": "/games/destruction-darius/80097",
+    "title": "DESTRUCTION DARIUS",
+    "title_attr": "DESTRUCTION DARIUS",
+    "developer": "3kliksphilip ",
+    "developer_attr": "3kliksphilip (@3kliksphilip)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 200,
+    "href": "/games/knightin-plus-demo/424089",
+    "title": "Knightin'+ Demo",
+    "title_attr": "Knightin'+ Demo",
+    "developer": "Wolod ",
+    "developer_attr": "Wolod (@Wolod)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 201,
+    "href": "/games/Tumanifestacion/678570",
+    "title": "Tu Manifestacion",
+    "title_attr": "Tu Manifestacion",
+    "developer": "HugInDev ",
+    "developer_attr": "HugInDev (@HugInDev)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 202,
+    "href": "/games/G2-Return/997895",
+    "title": "Granny 2 - Return",
+    "title_attr": "Granny 2 - Return",
+    "developer": "MS ",
+    "developer_attr": "MS (@MS_Developer)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 203,
+    "href": "/games/Inspectorwaffles/315923",
+    "title": "Inspector Waffles",
+    "title_attr": "Inspector Waffles",
+    "developer": "Goloso Games ",
+    "developer_attr": "Goloso Games (@golosogames)",
+    "verified": false,
+    "price_amount": "$12.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 204,
+    "href": "/games/PP4MobileFanGame/971307",
+    "title": "Poppy Playtime Chapter 4/5 Fan Game Mobile",
+    "title_attr": "Poppy Playtime Chapter 4/5 Fan Game Mobile",
+    "developer": "Likater ",
+    "developer_attr": "Likater (@Likater)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 205,
+    "href": "/games/MeetNikusaDemo/725103",
+    "title": "Friday Night Funkin MeetNikusa [Demo]",
+    "title_attr": "Friday Night Funkin MeetNikusa [Demo]",
+    "developer": "Reina__2003 ",
+    "developer_attr": "Reina__2003 (@Reina__2003)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 206,
+    "href": "/games/dolly/75974",
+    "title": "DOLLY",
+    "title_attr": "DOLLY",
+    "developer": "blakemwood ",
+    "developer_attr": "blakemwood (@blakemwood)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 207,
+    "href": "/games/beyond-perception/28833",
+    "title": "Beyond Perception",
+    "title_attr": "Beyond Perception",
+    "developer": "DavynKaran ",
+    "developer_attr": "DavynKaran (@DavynKaran)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 208,
+    "href": "/games/of-guards-and-thieves-now-free-to-play/17892",
+    "title": "Of Guards And Thieves - Now FREE TO PLAY",
+    "title_attr": "Of Guards And Thieves - Now FREE TO PLAY",
+    "developer": "cominu ",
+    "developer_attr": "cominu (@cominu)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 209,
+    "href": "/games/badass-inc/74625",
+    "title": "Badass Inc.",
+    "title_attr": "Badass Inc.",
+    "developer": "Motion Twin ",
+    "developer_attr": "Motion Twin (@motionTwin)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 210,
+    "href": "/games/portvalley/400662",
+    "title": "Port Valley",
+    "title_attr": "Port Valley",
+    "developer": "WrongPixel ",
+    "developer_attr": "WrongPixel (@WrongPixel)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 211,
+    "href": "/games/utptbrandroidport/927424",
+    "title": "Undertale para Android em Português Brasileiro (gamepad incluso no jogo)",
+    "title_attr": "Undertale para Android em Português Brasileiro (gamepad incluso no jogo)",
+    "developer": "Hadrian Soares (UT Porter) ",
+    "developer_attr": "Hadrian Soares (UT Porter) (@HadrianSoaresUTPorter)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 212,
+    "href": "/games/unity-api/15887",
+    "title": "Unity API",
+    "title_attr": "Unity API",
+    "developer": "infected_bytes ",
+    "developer_attr": "infected_bytes (@infected_bytes)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 213,
+    "href": "/games/vibrant-venture/397907",
+    "title": "Vibrant Venture",
+    "title_attr": "Vibrant Venture",
+    "developer": "Semag Games ",
+    "developer_attr": "Semag Games (@Semag)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 214,
+    "href": "/games/the-wild-at-heart/500465",
+    "title": "The Wild at Heart",
+    "title_attr": "The Wild at Heart",
+    "developer": "Moonlight Kids ",
+    "developer_attr": "Moonlight Kids (@moonlightkids)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 215,
+    "href": "/games/HN-Old-Style-2/869472",
+    "title": "Hello Neighbor Old Style",
+    "title_attr": "Hello Neighbor Old Style",
+    "developer": "MissingEntity ",
+    "developer_attr": "MissingEntity (@MissingEntity)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 216,
+    "href": "/games/LAZR/474906",
+    "title": "Lazr - A Cyberpunk Platformer",
+    "title_attr": "Lazr - A Cyberpunk Platformer",
+    "developer": "mrgrak ",
+    "developer_attr": "mrgrak (@mrgrak)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 217,
+    "href": "/games/400-years/12797",
+    "title": "400 Years",
+    "title_attr": "400 Years",
+    "developer": "scriptwelder ",
+    "developer_attr": "scriptwelder (@scriptwelder)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 218,
+    "href": "/games/mainlining/131385",
+    "title": "Mainlining",
+    "title_attr": "Mainlining",
+    "developer": "Rebelephant ",
+    "developer_attr": "Rebelephant (@samread5)",
+    "verified": false,
+    "price_amount": "$6.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 219,
+    "href": "/games/deep-sleep/15094",
+    "title": "Deep Sleep",
+    "title_attr": "Deep Sleep",
+    "developer": "scriptwelder ",
+    "developer_attr": "scriptwelder (@scriptwelder)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 220,
+    "href": "/games/persist/15556",
+    "title": "Persist",
+    "title_attr": "Persist",
+    "developer": "AdventureIslands ",
+    "developer_attr": "AdventureIslands (@AdventureIslands)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 221,
+    "href": "/games/memorialpillage/616300",
+    "title": "Memorial Pillage",
+    "title_attr": "Memorial Pillage",
+    "developer": "Ivan Zanotti ",
+    "developer_attr": "Ivan Zanotti (@MyMadnessWorks)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 222,
+    "href": "/games/citizen-life/415327",
+    "title": "Citizen Life - A City Life Simulator",
+    "title_attr": "Citizen Life - A City Life Simulator",
+    "developer": "Gigicom ",
+    "developer_attr": "Gigicom (@Gigicom)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 223,
+    "href": "/games/streets-of-rogue/184550",
+    "title": "Streets of Rogue",
+    "title_attr": "Streets of Rogue",
+    "developer": "Madguy90 ",
+    "developer_attr": "Madguy90 (@Madguy90)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 224,
+    "href": "/games/heart-slash/23115",
+    "title": "Heart&Slash",
+    "title_attr": "Heart&Slash",
+    "developer": "juanraigada ",
+    "developer_attr": "juanraigada (@juanraigada)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 225,
+    "href": "/games/the-deepest-sleep/30979",
+    "title": "The Deepest Sleep",
+    "title_attr": "The Deepest Sleep",
+    "developer": "scriptwelder ",
+    "developer_attr": "scriptwelder (@scriptwelder)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 226,
+    "href": "/games/super-crate-box/3771",
+    "title": "Super Crate Box",
+    "title_attr": "Super Crate Box",
+    "developer": "vlambeer ",
+    "developer_attr": "vlambeer (@vlambeer)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 227,
+    "href": "/games/Unbound/410004",
+    "title": "Unbound: Worlds Apart Prologue",
+    "title_attr": "Unbound: Worlds Apart Prologue",
+    "developer": "AlienPixel51 ",
+    "developer_attr": "AlienPixel51 (@AlienPixel51)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 228,
+    "href": "/games/Gunfighters/410153",
+    "title": "Gunfighters",
+    "title_attr": "Gunfighters",
+    "developer": "FlintEastwood ",
+    "developer_attr": "FlintEastwood (@FlintEastwood)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 229,
+    "href": "/games/undertalenexus/647938",
+    "title": "Undertale Nexus",
+    "title_attr": "Undertale Nexus",
+    "developer": "Marsilies ",
+    "developer_attr": "Marsilies (@Marsilies)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 230,
+    "href": "/games/scarlethollow/541548",
+    "title": "Scarlet Hollow",
+    "title_attr": "Scarlet Hollow",
+    "developer": "blacktabbygames ",
+    "developer_attr": "blacktabbygames (@blacktabbygames)",
+    "verified": false,
+    "price_amount": "$19.98",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 231,
+    "href": "/games/belle/419352",
+    "title": "Belle Boomerang",
+    "title_attr": "Belle Boomerang",
+    "developer": "Narwhalnut ",
+    "developer_attr": "Narwhalnut (@Narwhalnut)",
+    "verified": false,
+    "price_amount": "$7.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 232,
+    "href": "/games/choochoocharles/651907",
+    "title": "Choo-Choo Charles",
+    "title_attr": "Choo-Choo Charles",
+    "developer": "TwoStarGames ",
+    "developer_attr": "TwoStarGames (@TwoStarGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 233,
+    "href": "/games/nox-timore/35834",
+    "title": "Nox Timore",
+    "title_attr": "Nox Timore",
+    "developer": "Vidas Games ",
+    "developer_attr": "Vidas Games (@Vidas_Salavejus)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 234,
+    "href": "/games/Zordak/348021",
+    "title": "Zordak",
+    "title_attr": "Zordak",
+    "developer": "Apapappa ",
+    "developer_attr": "Apapappa (@Apapappa)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 235,
+    "href": "/games/don-t-escape/16037",
+    "title": "Don't Escape",
+    "title_attr": "Don't Escape",
+    "developer": "scriptwelder ",
+    "developer_attr": "scriptwelder (@scriptwelder)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 236,
+    "href": "/games/dnc/52054",
+    "title": "A Dragon Named Coal",
+    "title_attr": "A Dragon Named Coal",
+    "developer": "Ash Blue ",
+    "developer_attr": "Ash Blue (@ashblue)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 237,
+    "href": "/games/missed-messages/416704",
+    "title": "missed messages.",
+    "title_attr": "missed messages.",
+    "developer": "Angela He ",
+    "developer_attr": "Angela He (@Zephy0)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 238,
+    "href": "/games/voyd/54050",
+    "title": "VoYD",
+    "title_attr": "VoYD",
+    "developer": "NatPash ",
+    "developer_attr": "NatPash (@NatPash)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 239,
+    "href": "/games/fnac2mobile/489349",
+    "title": "FNaC 2 Mobile",
+    "title_attr": "FNaC 2 Mobile",
+    "developer": "Nikita Nifedow ",
+    "developer_attr": "Nikita Nifedow (@RageonNickR)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 240,
+    "href": "/games/faerie-afterlight/447142",
+    "title": "Faerie Afterlight",
+    "title_attr": "Faerie Afterlight",
+    "developer": "Ilham Effendi ",
+    "developer_attr": "Ilham Effendi (@ilhamhe)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 241,
+    "href": "/games/townseek/607904",
+    "title": "Townseek",
+    "title_attr": "Townseek",
+    "developer": "Whales And Games 🐳 ",
+    "developer_attr": "Whales And Games 🐳 (@WhalesAndGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 242,
+    "href": "/games/dungeondrafters/476477",
+    "title": "Dungeon Drafters",
+    "title_attr": "Dungeon Drafters",
+    "developer": "DungeonDrafters ",
+    "developer_attr": "DungeonDrafters (@DungeonDrafters)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 243,
+    "href": "/games/noplaceforbravery/518545",
+    "title": "No Place for Bravery",
+    "title_attr": "No Place for Bravery",
+    "developer": "Glitch Factory ",
+    "developer_attr": "Glitch Factory (@GlitchFTY)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 244,
+    "href": "/games/murder-at-masquerade-manor/19336",
+    "title": "Murder at Masquerade Manor",
+    "title_attr": "Murder at Masquerade Manor",
+    "developer": "skysthelimit_old ",
+    "developer_attr": "skysthelimit_old (@skysthelimit_old)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 245,
+    "href": "/games/exodemon/141891",
+    "title": "Exodemon",
+    "title_attr": "Exodemon",
+    "developer": "Kuupu ",
+    "developer_attr": "Kuupu (@kuupudev)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 246,
+    "href": "/games/rajithegame/296954",
+    "title": "Raji: An Ancient Epic",
+    "title_attr": "Raji: An Ancient Epic",
+    "developer": "Nodding Heads Games ",
+    "developer_attr": "Nodding Heads Games (@RajiGame)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 247,
+    "href": "/games/waterfall-canyon/29106",
+    "title": "Waterfall Canyon",
+    "title_attr": "Waterfall Canyon",
+    "developer": "Brianjkd ",
+    "developer_attr": "Brianjkd (@Brianjkd)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 248,
+    "href": "/games/dungeon-souls/59225",
+    "title": "Dungeon Souls",
+    "title_attr": "Dungeon Souls",
+    "developer": "Mwaayk ",
+    "developer_attr": "Mwaayk (@Mwaayk)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 249,
+    "href": "/games/LegendOfKeepers/377755",
+    "title": "Legend of Keepers",
+    "title_attr": "Legend of Keepers",
+    "developer": "Goblinz Studio ",
+    "developer_attr": "Goblinz Studio (@goblinzstudio)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 250,
+    "href": "/games/enviro-bear-2000/211",
+    "title": "Enviro-Bear 2000",
+    "title_attr": "Enviro-Bear 2000",
+    "developer": "Crackerblocks ",
+    "developer_attr": "Crackerblocks (@Crackerblocks)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 251,
+    "href": "/games/Eburnean/247482",
+    "title": "Eburnean",
+    "title_attr": "Eburnean",
+    "developer": "Lucas Delvallet ",
+    "developer_attr": "Lucas Delvallet (@Fusoy)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 252,
+    "href": "/games/CloseYourEyes/316946",
+    "title": "Close Your Eyes",
+    "title_attr": "Close Your Eyes",
+    "developer": "Gamagami ",
+    "developer_attr": "Gamagami (@Gamagami)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 253,
+    "href": "/games/SallyExeCN_Anroid/671023",
+    "title": "Sally.exe: CN - Eye of three Android Port",
+    "title_attr": "Sally.exe: CN - Eye of three Android Port",
+    "developer": "leosa002 ",
+    "developer_attr": "leosa002 (@leosa002)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 254,
+    "href": "/games/i-remember-the-rain/8343",
+    "title": "I Remember The Rain",
+    "title_attr": "I Remember The Rain",
+    "developer": "Jordan Browne ",
+    "developer_attr": "Jordan Browne (@Jordnb)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 255,
+    "href": "/games/lakeview-cabin/18469",
+    "title": "Lakeview Cabin",
+    "title_attr": "Lakeview Cabin",
+    "developer": "Hypnohustler ",
+    "developer_attr": "Hypnohustler (@Hypnohustler)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 256,
+    "href": "/games/play-with-me/182603",
+    "title": "Play With Me",
+    "title_attr": "Play With Me",
+    "developer": "C6H8O7 ",
+    "developer_attr": "C6H8O7 (@C6H8O7)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 257,
+    "href": "/games/HNTPS/655389",
+    "title": "Hello Neighbor: The Persistent Soul (Reboot)",
+    "title_attr": "Hello Neighbor: The Persistent Soul (Reboot)",
+    "developer": "Mime_Neighbor ",
+    "developer_attr": "Mime_Neighbor (@Mime_Neighbor)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 258,
+    "href": "/games/dusttale_reimagined/519772",
+    "title": "DUSTTALE Reimagined (Cancelled)",
+    "title_attr": "DUSTTALE Reimagined (Cancelled)",
+    "developer": "ElMaster ",
+    "developer_attr": "ElMaster (@ElMasterTrolaster)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 259,
+    "href": "/games/ShoresUnknown/308235",
+    "title": "Shores Unknown",
+    "title_attr": "Shores Unknown",
+    "developer": "Vallynne ",
+    "developer_attr": "Vallynne (@Vallynne)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 260,
+    "href": "/games/fusion-gamejolt-api/27301",
+    "title": "Clickteam Fusion 2.5 GameJoltAPI",
+    "title_attr": "Clickteam Fusion 2.5 GameJoltAPI",
+    "developer": "Uppernate ",
+    "developer_attr": "Uppernate (@Uppernate)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 261,
+    "href": "/games/bunker16/24718",
+    "title": "Bunker16",
+    "title_attr": "Bunker16",
+    "developer": "freeman08 ",
+    "developer_attr": "freeman08 (@freeman08)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 262,
+    "href": "/games/maidenspell/399676",
+    "title": "Maiden & Spell",
+    "title_attr": "Maiden & Spell",
+    "developer": "mino_dev ",
+    "developer_attr": "mino_dev (@mino_dev)",
+    "verified": false,
+    "price_amount": "$12.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 263,
+    "href": "/games/polybius/407519",
+    "title": "POLYBIUS",
+    "title_attr": "POLYBIUS",
+    "developer": "Radiance Team ",
+    "developer_attr": "Radiance Team (@RadianceGamesOfficial)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 264,
+    "href": "/games/office-management-101/24106",
+    "title": "Office Management 101",
+    "title_attr": "Office Management 101",
+    "developer": "tulevik.EU ",
+    "developer_attr": "tulevik.EU (@tulevikEU)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 265,
+    "href": "/games/clickerbirth/634533",
+    "title": "The Binding of Isaac Four Souls Dice Thrower",
+    "title_attr": "The Binding of Isaac Four Souls Dice Thrower",
+    "developer": "LazyGuyGames ",
+    "developer_attr": "LazyGuyGames (@lazyguygames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 266,
+    "href": "/games/nextdoor/595745",
+    "title": "NextDoor",
+    "title_attr": "NextDoor",
+    "developer": "Broelbrak ",
+    "developer_attr": "Broelbrak (@Broelbrak)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 267,
+    "href": "/games/granny3evolved/1036792",
+    "title": "Granny 3 Evolved",
+    "title_attr": "Granny 3 Evolved",
+    "developer": "OmGi ",
+    "developer_attr": "OmGi (@omgi_official)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 268,
+    "href": "/games/stowaway-alpha-demo/35366",
+    "title": "Stowaway: [Alpha Demo]",
+    "title_attr": "Stowaway: [Alpha Demo]",
+    "developer": "Solar-Gate-Studios ",
+    "developer_attr": "Solar-Gate-Studios (@Solar-Gate-Studios)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 269,
+    "href": "/games/whiskers/72391",
+    "title": "Whiskers",
+    "title_attr": "Whiskers",
+    "developer": "Copperbolt ",
+    "developer_attr": "Copperbolt (@copperbolt)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 270,
+    "href": "/games/seven-mysteries/16010",
+    "title": "Seven Mysteries",
+    "title_attr": "Seven Mysteries",
+    "developer": "Sang Hendrix ",
+    "developer_attr": "Sang Hendrix (@sanghendrix)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 271,
+    "href": "/games/Altiros/514661",
+    "title": "Altiros",
+    "title_attr": "Altiros",
+    "developer": "Heatherglade Team ",
+    "developer_attr": "Heatherglade Team (@Heatherglade_Team)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 272,
+    "href": "/games/CET/121625",
+    "title": "Circle Empires Tactics",
+    "title_attr": "Circle Empires Tactics",
+    "developer": "Mihkelt ",
+    "developer_attr": "Mihkelt (@Mihkelt)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 273,
+    "href": "/games/railgunners/291060",
+    "title": "Railgunners",
+    "title_attr": "Railgunners",
+    "developer": "Expresso Studios ",
+    "developer_attr": "Expresso Studios (@expstudios)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 274,
+    "href": "/games/leninthelion/285539",
+    "title": "Lenin - The Lion",
+    "title_attr": "Lenin - The Lion",
+    "developer": "Lornyon ",
+    "developer_attr": "Lornyon (@Lornyon)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 275,
+    "href": "/games/froggy-vs-carolina-2/346164",
+    "title": "Froggy vs. Carolina 2",
+    "title_attr": "Froggy vs. Carolina 2",
+    "developer": "GKProduction ",
+    "developer_attr": "GKProduction (@GKProduction)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-html5 -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 276,
+    "href": "/games/LISA-The-Timeless/629435",
+    "title": "LISA: The Timeless",
+    "title_attr": "LISA: The Timeless",
+    "developer": "Torrrington ",
+    "developer_attr": "Torrrington (@Torrrington)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 277,
+    "href": "/games/pileup/430447",
+    "title": "Pile Up",
+    "title_attr": "Pile Up",
+    "developer": "Seed by Seed ",
+    "developer_attr": "Seed by Seed (@seedbyseed)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 278,
+    "href": "/games/daveandbambi/643552",
+    "title": "Vs. Dave and Bambi",
+    "title_attr": "Vs. Dave and Bambi",
+    "developer": "TheBuilderXD ",
+    "developer_attr": "TheBuilderXD (@TheBuilderXD)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 279,
+    "href": "/games/Mono/229866",
+    "title": "Mono",
+    "title_attr": "Mono",
+    "developer": "JeliLiam ",
+    "developer_attr": "JeliLiam (@JeliLiam)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 280,
+    "href": "/games/SkeletalDanceParty/335013",
+    "title": "Skeletal Dance Party",
+    "title_attr": "Skeletal Dance Party",
+    "developer": "Catalope Games ",
+    "developer_attr": "Catalope Games (@CatalopeGames)",
+    "verified": false,
+    "price_amount": "$8.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 281,
+    "href": "/games/YOU/1062872",
+    "title": "Y O U",
+    "title_attr": "Y O U",
+    "developer": "Miles Games ",
+    "developer_attr": "Miles Games (@Miles_Games)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 282,
+    "href": "/games/gentlemen-dispute/19433",
+    "title": "Gentlemen Dispute",
+    "title_attr": "Gentlemen Dispute",
+    "developer": "Juicy Beast ",
+    "developer_attr": "Juicy Beast (@juicybeast)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 283,
+    "href": "/games/Crumble/413270",
+    "title": "Crumble",
+    "title_attr": "Crumble",
+    "developer": "anstabo ",
+    "developer_attr": "anstabo (@anstabo)",
+    "verified": false,
+    "price_amount": "$15",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 284,
+    "href": "/games/apocryph/295865",
+    "title": "Apocryph",
+    "title_attr": "Apocryph",
+    "developer": "Bigzur ",
+    "developer_attr": "Bigzur (@Bigzur)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 285,
+    "href": "/games/redeclipse/73896",
+    "title": "Red Eclipse",
+    "title_attr": "Red Eclipse",
+    "developer": "Red Eclipse Team ",
+    "developer_attr": "Red Eclipse Team (@RedEclipseTeam)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 286,
+    "href": "/games/MyLittleBlacksmithShop/279880",
+    "title": "My Little Blacksmith Shop",
+    "title_attr": "My Little Blacksmith Shop",
+    "developer": "Dasius ",
+    "developer_attr": "Dasius (@Dasius)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 287,
+    "href": "/games/MaskOfSemblance/277888",
+    "title": "Mask Of Semblance",
+    "title_attr": "Mask Of Semblance",
+    "developer": "Red Essence Games ",
+    "developer_attr": "Red Essence Games (@RedEssenceGames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 288,
+    "href": "/games/glitchinthesystem/298561",
+    "title": "Glitch in the System",
+    "title_attr": "Glitch in the System",
+    "developer": "Sarcastic Pasta Games ",
+    "developer_attr": "Sarcastic Pasta Games (@SarcasticPasta)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 289,
+    "href": "/games/NamelessCat/417750",
+    "title": "Nameless Cat",
+    "title_attr": "Nameless Cat",
+    "developer": "2030Qiu ",
+    "developer_attr": "2030Qiu (@2030Qiu)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 290,
+    "href": "/games/empires-of-the-undergrowth/144667",
+    "title": "Empires of the Undergrowth",
+    "title_attr": "Empires of the Undergrowth",
+    "developer": "Slug Disco ",
+    "developer_attr": "Slug Disco (@SlugDisco)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 291,
+    "href": "/games/riddle-transfer-2/149520",
+    "title": "Riddle Transfer 2",
+    "title_attr": "Riddle Transfer 2",
+    "developer": "Jonochrome ",
+    "developer_attr": "Jonochrome (@Jonochrome)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 292,
+    "href": "/games/consternation_2/359719",
+    "title": "Consternation 2",
+    "title_attr": "Consternation 2",
+    "developer": "CrackedGhostGames ",
+    "developer_attr": "CrackedGhostGames (@realCGG)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 293,
+    "href": "/games/Unicorn/277452",
+    "title": "Unicorn",
+    "title_attr": "Unicorn",
+    "developer": "Dltaccnt ",
+    "developer_attr": "Dltaccnt (@Deletedaccnt)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 294,
+    "href": "/games/Granny-chapter-two-reworked/976524",
+    "title": "Granny Chapter Two Reworked",
+    "title_attr": "Granny Chapter Two Reworked",
+    "developer": "Granny Legacy ",
+    "developer_attr": "Granny Legacy (@Granny-Legacy)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 295,
+    "href": "/games/twinalchemycollective/290443",
+    "title": "Great Gold Bird, Great Dark Yawn",
+    "title_attr": "Great Gold Bird, Great Dark Yawn",
+    "developer": "Night People Games ",
+    "developer_attr": "Night People Games (@nightpeoplegames)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 296,
+    "href": "/games/fredbears83r/898130",
+    "title": "nrobeR 38 :s'raebderF",
+    "title_attr": "nrobeR 38 :s'raebderF",
+    "developer": "Toster ",
+    "developer_attr": "Toster (@TosterDEV)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 297,
+    "href": "/games/endfallgame/501880",
+    "title": "Endfall",
+    "title_attr": "Endfall",
+    "developer": "ElPichón ",
+    "developer_attr": "ElPichón (@ElPichon)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 298,
+    "href": "/games/justsurvive/578638",
+    "title": "Just survive",
+    "title_attr": "Just survive",
+    "developer": "JordanLIS ",
+    "developer_attr": "JordanLIS (@JordanLIS)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 299,
+    "href": "/games/broken-puppet/109675",
+    "title": "Broken Puppet",
+    "title_attr": "Broken Puppet",
+    "developer": "BrokenPuppet ",
+    "developer_attr": "BrokenPuppet (@BrokenPuppet)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 300,
+    "href": "/games/swamp-sim-horror/20797",
+    "title": "Swamp Sim Horror",
+    "title_attr": "Swamp Sim Horror",
+    "developer": "Arman Karshenas ",
+    "developer_attr": "Arman Karshenas (@Tokyomage)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 301,
+    "href": "/games/menagerie1/36236",
+    "title": "Menagerie I: Exoptable Money",
+    "title_attr": "Menagerie I: Exoptable Money",
+    "developer": "Wertpol ",
+    "developer_attr": "Wertpol (@Wertpol)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 302,
+    "href": "/games/not-everything-is-flammable/41927",
+    "title": "Not Everything is Flammable",
+    "title_attr": "Not Everything is Flammable",
+    "developer": "DAM ",
+    "developer_attr": "DAM (@DAM)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 303,
+    "href": "/games/orange-roulette/12496",
+    "title": "Orange Roulette",
+    "title_attr": "Orange Roulette",
+    "developer": "Michael Houser ",
+    "developer_attr": "Michael Houser (@Matzerath)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-html5 -icon",
+      "jolticon jolticon-flash -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 304,
+    "href": "/games/Sjjbahftf/294246",
+    "title": "Super JoJo’s Bizarre Adventure: Heritage for the Future",
+    "title_attr": "Super JoJo’s Bizarre Adventure: Heritage for the Future",
+    "developer": "Willuigi Ware Inc. (a.k.a. The WilluigiBigmak) ",
+    "developer_attr": "Willuigi Ware Inc. (a.k.a. The WilluigiBigmak) (@Bigmak)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 305,
+    "href": "/games/foc-us/20156",
+    "title": "FOC/US",
+    "title_attr": "FOC/US",
+    "developer": "Felix Park ",
+    "developer_attr": "Felix Park (@felixjwpark)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 306,
+    "href": "/games/tess/34732",
+    "title": "Tess",
+    "title_attr": "Tess",
+    "developer": "GIRakaCHEEZER ",
+    "developer_attr": "GIRakaCHEEZER (@GIRakaCHEEZER)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 307,
+    "href": "/games/starstruck/431185",
+    "title": "Starstruck",
+    "title_attr": "Starstruck",
+    "developer": "Just Ralph ",
+    "developer_attr": "Just Ralph (@justralph)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Name Your Price",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 308,
+    "href": "/games/iris/26626",
+    "title": "Iris",
+    "title_attr": "Iris",
+    "developer": "EtherealEquilibrium ",
+    "developer_attr": "EtherealEquilibrium (@IrisJourney)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 309,
+    "href": "/games/soniceditrom-android/899122",
+    "title": "SonicEDIT.ROM - EYX (Official) Android Port",
+    "title_attr": "SonicEDIT.ROM - EYX (Official) Android Port",
+    "developer": "༺𖤐 𝕬𝖟𝖚𝖓𝖊𝖑 𖤐༻ ",
+    "developer_attr": "༺𖤐 𝕬𝖟𝖚𝖓𝖊𝖑 𖤐༻ (@ls_develop)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 310,
+    "href": "/games/viola/496547",
+    "title": "Viola: The Heroine's Melody",
+    "title_attr": "Viola: The Heroine's Melody",
+    "developer": "OhThirtyFour ",
+    "developer_attr": "OhThirtyFour (@OhThirtyFour)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 311,
+    "href": "/games/ScissorsandPinkAngelsGame/992562",
+    "title": "Scissors and Pink Angels",
+    "title_attr": "Scissors and Pink Angels",
+    "developer": "Kyles_park68 ",
+    "developer_attr": "Kyles_park68 (@Kyles_park68)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 312,
+    "href": "/games/box-life/17952",
+    "title": "Box Life",
+    "title_attr": "Box Life",
+    "developer": "tequibo ",
+    "developer_attr": "tequibo (@tequibo)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 313,
+    "href": "/games/scrap-garden-demo/60942",
+    "title": "Scrap Garden Demo",
+    "title_attr": "Scrap Garden Demo",
+    "developer": "Tiny Magicians (@EgisBa) ",
+    "developer_attr": "Tiny Magicians (@EgisBa) (@EgisBa)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 314,
+    "href": "/games/eko/81052",
+    "title": "Eko",
+    "title_attr": "Eko",
+    "developer": "Yword ",
+    "developer_attr": "Yword (@Yword)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 315,
+    "href": "/games/MsDosPaint/480726",
+    "title": "MS-DOS Paint",
+    "title_attr": "MS-DOS Paint",
+    "developer": "Ｄｏｂｒ ",
+    "developer_attr": "Ｄｏｂｒ (@Dobr_Games)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 316,
+    "href": "/games/the-last-time/78998",
+    "title": "The Last Time",
+    "title_attr": "The Last Time",
+    "developer": "Big_Cow ",
+    "developer_attr": "Big_Cow (@Big_Cow)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-unity -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 317,
+    "href": "/games/theadventurepals/173637",
+    "title": "The Adventure Pals",
+    "title_attr": "The Adventure Pals",
+    "developer": "Massive Monster ",
+    "developer_attr": "Massive Monster (@MassiveMonster)",
+    "verified": false,
+    "price_amount": "$14.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 318,
+    "href": "/games/keepinmind/143174",
+    "title": "Keep in Mind: Remastered",
+    "title_attr": "Keep in Mind: Remastered",
+    "developer": "akuparagames ",
+    "developer_attr": "akuparagames (@akuparagames)",
+    "verified": true,
+    "price_amount": "$1.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 319,
+    "href": "/games/space-funeral/3492",
+    "title": "Space Funeral",
+    "title_attr": "Space Funeral",
+    "developer": "thecatamites ",
+    "developer_attr": "thecatamites (@thecatamites)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 320,
+    "href": "/games/toasty/478802",
+    "title": "Toasty: Ashes of Dusk LIVE ON KICKSTARTER",
+    "title_attr": "Toasty: Ashes of Dusk LIVE ON KICKSTARTER",
+    "developer": "PocketLlama ",
+    "developer_attr": "PocketLlama (@PocketLlama)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 321,
+    "href": "/games/rehamstered/370565",
+    "title": "Infinitrap: Rehamstered",
+    "title_attr": "Infinitrap: Rehamstered",
+    "developer": "Cobolfoo ",
+    "developer_attr": "Cobolfoo (@cobolfoo)",
+    "verified": false,
+    "price_amount": "$5.99",
+    "price_tag": null,
+    "os_icons": [
+      "jolticon jolticon-windows -icon",
+      "jolticon jolticon-mac -icon",
+      "jolticon jolticon-linux -icon",
+      "jolticon jolticon-other-os -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 322,
+    "href": "/games/yunglixomod/655212",
+    "title": "FNF vs. Yung Lixo (Full WeeK)",
+    "title_attr": "FNF vs. Yung Lixo (Full WeeK)",
+    "developer": "Lone__ ",
+    "developer_attr": "Lone__ (@Lone__)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 323,
+    "href": "/games/lightstepchronicles/400809",
+    "title": "Lightstep Chronicles",
+    "title_attr": "Lightstep Chronicles",
+    "developer": "Eipix ",
+    "developer_attr": "Eipix (@Eipix)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": "Free",
+    "os_icons": [
+      "jolticon jolticon-windows -icon"
+    ],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  },
+  {
+    "position": 324,
+    "href": "/games/machinebreath/427290",
+    "title": "the machine that BREATHES",
+    "title_attr": "the machine that BREATHES",
+    "developer": "choinheap ",
+    "developer_attr": "choinheap (@choinheap)",
+    "verified": false,
+    "price_amount": null,
+    "price_tag": null,
+    "os_icons": [],
+    "scraped_at": "2026-11-30T12:26:33+00:00",
+    "source_url": "https://gamejolt.com/games/best"
+  }
+]
