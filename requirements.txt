@@ -1,0 +1,5 @@
+playwright>=1.45
+pandas>=2.1
+# Apache Airflow is installed separately inside WSL/Ubuntu with the official
+# constraints file (see README -> "How to run Airflow" or scripts/setup_airflow_wsl.sh):
+# apache-airflow==3.4.0
