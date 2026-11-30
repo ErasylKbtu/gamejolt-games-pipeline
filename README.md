@@ -11,6 +11,11 @@ Playwright scraping of a JavaScript-rendered page → cleaning with pandas → S
 
 Course: Data Collection and Preparation
 
+## Report and presentation
+
+- Project report (PDF, 12 pages): [docs/Final_Project_Report.pdf](docs/Final_Project_Report.pdf)
+- Presentation slides (PDF, 8 slides): [docs/Final_Project_Presentation.pdf](docs/Final_Project_Presentation.pdf)
+
 ## Website description
 
 **[itch.io](https://itch.io)** is an open marketplace for independent (indie) video games.
