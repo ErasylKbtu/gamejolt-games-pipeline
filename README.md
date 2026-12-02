@@ -5,9 +5,11 @@ Playwright scraping of a JavaScript-rendered page → cleaning with pandas → S
 
 ## Team
 
-| Name | Student ID | Group |
-|------|-----------|-------|
-| Karas Yerassyl | 23B031334 | individual project |
+| Name | Student ID |
+|------|-----------|
+| Karas Yerassyl | 23B031334 |
+| Baizhan Zere | 23B031238 |
+| Zhaksylyk Torekhan | 23B031461 |
 
 Course: Data Collection and Preparation, Kazakh-British Technical University
 
